@@ -24,8 +24,9 @@
 | 类型错误能被门禁拦截 | L2 | 注入演练（见执行记录） | pnpm typecheck | ✅ |
 | 无硬编码密钥 | L2 | scripts/check-secrets.mjs | make check | ✅ |
 | 桌面/移动端渲染无溢出、详情面板可用 | L2 | impeccable shot + ego-browser 目检 | 截图于 .impeccable/shots/ | ✅ |
-| workflow 定时跑通并 commit | L2 | GitHub Actions | workflow_dispatch 人工触发 | ⏳ 待建仓后人工 |
-| /models/ 线上可访问 | L2 | Workers 部署 | 浏览器访问目标 URL | ⏳ 待人工部署 |
+| workflow 手动触发并 commit | L2 | GitHub Actions | `gh workflow run update-data.yml` | ✅（run 48095714734，commit ec781d2） |
+| /models/ 线上可访问 | L2 | Workers 部署 | curl/截图生产 URL | ✅（页面/资源/数据 200） |
+| Workers Builds push 自动部署 | L2 | Workers Builds | push 后 Dashboard 部署记录 | ⏳ 待连接后验证 |
 
 ## L3 触发说明
 
@@ -48,3 +49,6 @@
 | 2026-12-07 | make check | format/lint/typecheck/test/build/secrets 全绿 |
 | 2026-12-07 | 注入 `const injected: number = "not a number"` → pnpm typecheck | 拦截（TS2322），还原后通过 |
 | 2026-12-07 | impeccable shot 1440x900 / 390x844 + 详情面板截图 | 目检通过；修复移动端列溢出与 token 格式化精度 |
+| 2026-12-08 | npx wrangler deploy | 成功；routes 已创建；Version d19f1125 |
+| 2026-12-08 | curl 生产 URL | /models/ 200、JS/CSS/数据 200、/models 307、根路径 404 |
+| 2026-12-08 | gh workflow run update-data | 成功；bot commit ec781d2 |

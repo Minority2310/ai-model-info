@@ -1,5 +1,25 @@
 # Handoff
 
+## 任务 10（2026-12-08）：Cloudflare Workers 上线与 GitHub 自动发布
+
+### 已完成
+- GitHub 公开仓库：https://github.com/Minority2310/ai-model-info（homepage 指向生产 URL）。
+- 初始提交 `eda478f`；CI 通过；Actions 默认权限已设为 read/write。
+- `wrangler.jsonc` 增加 `assets.base_path="/models"` 与两条路由；`wrangler@4.171.1` 固定；`packageManager pnpm@12.26.0`；`.nvmrc=24`。
+- 首次部署成功：Worker `ai-model-info`，Version `d19f1125-6673-45c0-8ed3-b3ddafecd462`；路由已创建。
+- 线上验收：`/models/` 200、JS/CSS/data 200、`/models` 307、根路径仍 404。
+- 数据 workflow 手动触发成功：run 48095714734，bot commit `ec781d2`。
+
+### 待用户完成
+- Workers Builds 连接：Dashboard → Workers & Pages → `ai-model-info` → Settings → Build → Connect Git repository；生产分支 `main`；Build `pnpm build`；Deploy `npx wrangler deploy`。
+- 连接后推送任意 commit 验证自动部署；再触发 `update-data` 验证数据 commit 也触发部署。
+
+### 注意
+- 首次路由生效有短暂传播延迟（首轮 curl 404，约 1 分钟后 200）。
+- 失败回滚：Dashboard Deployments 选上一版本；或移除两条 `/models` 路由恢复现有站点。
+
+---
+
 ## 任务 9（2026-12-08）：网络标志与红色分组标题
 
 ### 交付内容

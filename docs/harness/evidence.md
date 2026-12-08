@@ -9,4 +9,4 @@
 | G2 | pnpm test（契约用例） | latest.json 91 条全量解析通过；03-api 冻结 | 2026-12-07 | agent |
 | G3 | make check | 全部通过；错误注入（TS2322）被 typecheck 拦截后还原 | 2026-12-07 | agent |
 | G4 | pnpm test + impeccable shot + ego-browser | 26 tests passed；1440/390 截图+详情面板目检通过 | 2026-12-07 | agent |
-| G5 | pnpm build + vp preview --port 4173 | dist/ 产出，http://localhost:4173/models/ 本地验证通过；远程部署为人工步骤（见 05-deployment） | 2026-12-07 | agent |
+| G5 | pnpm build + vp preview + npx wrangler deploy | 本地 `/models/`、资源、数据 200；生产 https://agent.minority2310.com/models/ 200；两条路由已创建；数据 workflow 手动触发成功 | 2026-12-08 | agent |
