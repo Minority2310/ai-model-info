@@ -7,14 +7,20 @@
     "family": "qwen",
     "type": "chat",
     "description": "Qwen 4 small MoE (35B total, 3B active) with vision, tool calling and reasoning",
-    "providers_count": 21,
+    "providers_count": 25,
     "limit": {
       "context": 1048576,
       "output": 262144
     },
     "modalities": {
-      "input": ["text", "image", "video"],
-      "output": ["text"]
+      "input": [
+        "text",
+        "image",
+        "video"
+      ],
+      "output": [
+        "text"
+      ]
     },
     "capabilities": {
       "reasoning": true,
@@ -51,14 +57,19 @@
     "family": "minimax-m",
     "type": "chat",
     "description": "MiniMax flagship natively multimodal model for long-horizon coding and agentic tasks",
-    "providers_count": 19,
+    "providers_count": 22,
     "limit": {
       "context": 1000000,
       "output": 262144
     },
     "modalities": {
-      "input": ["text", "image"],
-      "output": ["text"]
+      "input": [
+        "text",
+        "image"
+      ],
+      "output": [
+        "text"
+      ]
     },
     "capabilities": {
       "reasoning": true,
@@ -94,14 +105,20 @@
     "family": "step",
     "type": "chat",
     "description": "StepFun's flagship model for agentic work, coding and professional tasks, with native text, image and video input and a 1M-token context window",
-    "providers_count": 16,
+    "providers_count": 17,
     "limit": {
       "context": 1000000,
       "output": 65536
     },
     "modalities": {
-      "input": ["text", "image", "video"],
-      "output": ["text"]
+      "input": [
+        "text",
+        "image",
+        "video"
+      ],
+      "output": [
+        "text"
+      ]
     },
     "capabilities": {
       "reasoning": true,
@@ -143,8 +160,12 @@
       "output": 4096
     },
     "modalities": {
-      "input": ["text"],
-      "output": ["text"]
+      "input": [
+        "text"
+      ],
+      "output": [
+        "text"
+      ]
     },
     "capabilities": {
       "reasoning": false,
@@ -181,8 +202,12 @@
       "output": 4096
     },
     "modalities": {
-      "input": ["text"],
-      "output": ["text"]
+      "input": [
+        "text"
+      ],
+      "output": [
+        "text"
+      ]
     },
     "capabilities": {
       "reasoning": false,
@@ -219,8 +244,12 @@
       "output": 4096
     },
     "modalities": {
-      "input": ["text"],
-      "output": ["text"]
+      "input": [
+        "text"
+      ],
+      "output": [
+        "text"
+      ]
     },
     "capabilities": {
       "reasoning": false,
@@ -257,8 +286,14 @@
       "output": 128000
     },
     "modalities": {
-      "input": ["text", "image", "pdf"],
-      "output": ["text"]
+      "input": [
+        "text",
+        "image",
+        "pdf"
+      ],
+      "output": [
+        "text"
+      ]
     },
     "capabilities": {
       "reasoning": true,
@@ -309,8 +344,14 @@
       "output": 128000
     },
     "modalities": {
-      "input": ["text", "image", "pdf"],
-      "output": ["text"]
+      "input": [
+        "text",
+        "image",
+        "pdf"
+      ],
+      "output": [
+        "text"
+      ]
     },
     "capabilities": {
       "reasoning": true,
@@ -361,8 +402,14 @@
       "output": 128000
     },
     "modalities": {
-      "input": ["text", "image", "pdf"],
-      "output": ["text"]
+      "input": [
+        "text",
+        "image",
+        "pdf"
+      ],
+      "output": [
+        "text"
+      ]
     },
     "capabilities": {
       "reasoning": true,
@@ -411,8 +458,14 @@
       "output": 128000
     },
     "modalities": {
-      "input": ["text", "image", "pdf"],
-      "output": ["text"]
+      "input": [
+        "text",
+        "image",
+        "pdf"
+      ],
+      "output": [
+        "text"
+      ]
     },
     "capabilities": {
       "reasoning": true,
@@ -455,14 +508,21 @@
     "family": "glm",
     "type": "chat",
     "description": "Multimodal GLM flagship model for coding, agents, and complex project delivery",
-    "providers_count": 41,
+    "providers_count": 46,
     "limit": {
       "context": 1000000,
       "output": 131072
     },
     "modalities": {
-      "input": ["text", "image", "video", "pdf"],
-      "output": ["text"]
+      "input": [
+        "text",
+        "image",
+        "video",
+        "pdf"
+      ],
+      "output": [
+        "text"
+      ]
     },
     "capabilities": {
       "reasoning": true,
@@ -499,14 +559,22 @@
     "family": "gemini",
     "type": "chat",
     "description": "Google's Gemini 4 model for fast, frontier-level coding, knowledge work and science workflows, with four thinking levels and a 1M-token context window",
-    "providers_count": 32,
+    "providers_count": 33,
     "limit": {
       "context": 1048576,
       "output": 65536
     },
     "modalities": {
-      "input": ["text", "image", "audio", "video", "pdf"],
-      "output": ["text"]
+      "input": [
+        "text",
+        "image",
+        "audio",
+        "video",
+        "pdf"
+      ],
+      "output": [
+        "text"
+      ]
     },
     "capabilities": {
       "reasoning": true,
@@ -546,14 +614,20 @@
     "family": "gpt-sol",
     "type": "chat",
     "description": "An efficient reasoning model for everyday work, multistep agentic workflows, and coding.",
-    "providers_count": 44,
+    "providers_count": 46,
     "limit": {
       "context": 1050000,
       "output": 128000
     },
     "modalities": {
-      "input": ["text", "image", "pdf"],
-      "output": ["text"]
+      "input": [
+        "text",
+        "image",
+        "pdf"
+      ],
+      "output": [
+        "text"
+      ]
     },
     "capabilities": {
       "reasoning": true,
@@ -615,14 +689,20 @@
     "family": "gpt-astra",
     "type": "chat",
     "description": "A frontier reasoning model for coding, computer use, and professional work such as slides, spreadsheets, and documents.",
-    "providers_count": 44,
+    "providers_count": 46,
     "limit": {
       "context": 1050000,
       "output": 128000
     },
     "modalities": {
-      "input": ["text", "image", "pdf"],
-      "output": ["text"]
+      "input": [
+        "text",
+        "image",
+        "pdf"
+      ],
+      "output": [
+        "text"
+      ]
     },
     "capabilities": {
       "reasoning": true,
@@ -690,8 +770,15 @@
       "output": 262144
     },
     "modalities": {
-      "input": ["text", "image", "video", "pdf"],
-      "output": ["text"]
+      "input": [
+        "text",
+        "image",
+        "video",
+        "pdf"
+      ],
+      "output": [
+        "text"
+      ]
     },
     "capabilities": {
       "reasoning": true,
@@ -735,8 +822,13 @@
       "output": 65536
     },
     "modalities": {
-      "input": ["text", "image"],
-      "output": ["text"]
+      "input": [
+        "text",
+        "image"
+      ],
+      "output": [
+        "text"
+      ]
     },
     "capabilities": {
       "reasoning": true,
@@ -772,14 +864,22 @@
     "family": "gemini",
     "type": "chat",
     "description": "Google's Gemini 4 model for everyday coding and agentic workflows, with four thinking levels and a 1M-token context window",
-    "providers_count": 31,
+    "providers_count": 32,
     "limit": {
       "context": 1048576,
       "output": 65536
     },
     "modalities": {
-      "input": ["text", "image", "audio", "video", "pdf"],
-      "output": ["text"]
+      "input": [
+        "text",
+        "image",
+        "audio",
+        "video",
+        "pdf"
+      ],
+      "output": [
+        "text"
+      ]
     },
     "capabilities": {
       "reasoning": true,
@@ -819,14 +919,22 @@
     "family": "gemini",
     "type": "chat",
     "description": "Google's most capable reasoning model for complex software engineering, deep math and science, high factual accuracy, and long-horizon autonomous agents",
-    "providers_count": 30,
+    "providers_count": 31,
     "limit": {
       "context": 1048576,
       "output": 65536
     },
     "modalities": {
-      "input": ["text", "image", "audio", "video", "pdf"],
-      "output": ["text"]
+      "input": [
+        "text",
+        "image",
+        "audio",
+        "video",
+        "pdf"
+      ],
+      "output": [
+        "text"
+      ]
     },
     "capabilities": {
       "reasoning": true,
@@ -866,14 +974,20 @@
     "family": "claude-fable",
     "type": "chat",
     "description": "Claude model for demanding reasoning and long-horizon agentic work",
-    "providers_count": 41,
+    "providers_count": 44,
     "limit": {
       "context": 1000000,
       "output": 128000
     },
     "modalities": {
-      "input": ["text", "image", "pdf"],
-      "output": ["text"]
+      "input": [
+        "text",
+        "image",
+        "pdf"
+      ],
+      "output": [
+        "text"
+      ]
     },
     "capabilities": {
       "reasoning": true,
@@ -917,8 +1031,13 @@
       "output": 128000
     },
     "modalities": {
-      "input": ["text", "image"],
-      "output": ["text"]
+      "input": [
+        "text",
+        "image"
+      ],
+      "output": [
+        "text"
+      ]
     },
     "capabilities": {
       "reasoning": true,
@@ -951,8 +1070,13 @@
       "output": 65536
     },
     "modalities": {
-      "input": ["text", "image"],
-      "output": ["text"]
+      "input": [
+        "text",
+        "image"
+      ],
+      "output": [
+        "text"
+      ]
     },
     "capabilities": {
       "reasoning": true,
@@ -994,8 +1118,15 @@
       "output": 131072
     },
     "modalities": {
-      "input": ["text", "image", "video", "pdf"],
-      "output": ["text"]
+      "input": [
+        "text",
+        "image",
+        "video",
+        "pdf"
+      ],
+      "output": [
+        "text"
+      ]
     },
     "capabilities": {
       "reasoning": true,
@@ -1032,14 +1163,20 @@
     "family": "gpt-terra",
     "type": "chat",
     "description": "Fast, efficient model for visual reasoning, precise computer use, and clear, natural writing.",
-    "providers_count": 50,
+    "providers_count": 53,
     "limit": {
       "context": 1050000,
       "output": 128000
     },
     "modalities": {
-      "input": ["text", "image", "pdf"],
-      "output": ["text"]
+      "input": [
+        "text",
+        "image",
+        "pdf"
+      ],
+      "output": [
+        "text"
+      ]
     },
     "capabilities": {
       "reasoning": true,
@@ -1107,8 +1244,14 @@
       "output": 1048576
     },
     "modalities": {
-      "input": ["text", "image", "video"],
-      "output": ["text"]
+      "input": [
+        "text",
+        "image",
+        "video"
+      ],
+      "output": [
+        "text"
+      ]
     },
     "capabilities": {
       "reasoning": true,
@@ -1141,14 +1284,20 @@
     "family": "kimi-pro",
     "type": "chat",
     "description": "Multimodal Kimi model with a 1M-token context window and always-on reasoning, for coding, 3D creation and financial research",
-    "providers_count": 107,
+    "providers_count": 111,
     "limit": {
       "context": 1048576,
       "output": 1048576
     },
     "modalities": {
-      "input": ["text", "image", "video"],
-      "output": ["text"]
+      "input": [
+        "text",
+        "image",
+        "video"
+      ],
+      "output": [
+        "text"
+      ]
     },
     "capabilities": {
       "reasoning": true,
@@ -1191,8 +1340,14 @@
       "output": 524288
     },
     "modalities": {
-      "input": ["text", "image", "video"],
-      "output": ["text"]
+      "input": [
+        "text",
+        "image",
+        "video"
+      ],
+      "output": [
+        "text"
+      ]
     },
     "capabilities": {
       "reasoning": true,
@@ -1228,14 +1383,19 @@
     "family": "deepseek-flash",
     "type": "chat",
     "description": "October 17 update of DeepSeek V4.1 Flash with improved reasoning, coding, agentic tasks, and visual understanding",
-    "providers_count": 174,
+    "providers_count": 175,
     "limit": {
       "context": 1000000,
       "output": 384000
     },
     "modalities": {
-      "input": ["text", "image"],
-      "output": ["text"]
+      "input": [
+        "text",
+        "image"
+      ],
+      "output": [
+        "text"
+      ]
     },
     "capabilities": {
       "reasoning": true,
@@ -1272,14 +1432,22 @@
     "family": "gemini",
     "type": "chat",
     "description": "Google's flagship reasoning model for complex software engineering, deep math and science, and long-horizon autonomous agents",
-    "providers_count": 42,
+    "providers_count": 43,
     "limit": {
       "context": 1048576,
       "output": 65536
     },
     "modalities": {
-      "input": ["text", "image", "audio", "video", "pdf"],
-      "output": ["text"]
+      "input": [
+        "text",
+        "image",
+        "audio",
+        "video",
+        "pdf"
+      ],
+      "output": [
+        "text"
+      ]
     },
     "capabilities": {
       "reasoning": true,
@@ -1319,14 +1487,20 @@
     "family": "claude-haiku",
     "type": "chat",
     "description": "Fast Claude model for responsive assistance, classification, and lightweight agents",
-    "providers_count": 65,
+    "providers_count": 68,
     "limit": {
       "context": 1000000,
       "output": 128000
     },
     "modalities": {
-      "input": ["text", "image", "pdf"],
-      "output": ["text"]
+      "input": [
+        "text",
+        "image",
+        "pdf"
+      ],
+      "output": [
+        "text"
+      ]
     },
     "capabilities": {
       "reasoning": true,
@@ -1394,8 +1568,16 @@
       "output": 32768
     },
     "modalities": {
-      "input": ["text", "image", "video", "pdf"],
-      "output": ["text", "image"]
+      "input": [
+        "text",
+        "image",
+        "video",
+        "pdf"
+      ],
+      "output": [
+        "text",
+        "image"
+      ]
     },
     "capabilities": {
       "reasoning": true,
@@ -1436,8 +1618,16 @@
       "output": null
     },
     "modalities": {
-      "input": ["text", "image", "audio", "video"],
-      "output": ["audio", "video"]
+      "input": [
+        "text",
+        "image",
+        "audio",
+        "video"
+      ],
+      "output": [
+        "audio",
+        "video"
+      ]
     },
     "capabilities": {
       "reasoning": false,
@@ -1470,8 +1660,13 @@
       "output": null
     },
     "modalities": {
-      "input": ["text", "image"],
-      "output": ["video"]
+      "input": [
+        "text",
+        "image"
+      ],
+      "output": [
+        "video"
+      ]
     },
     "capabilities": {
       "reasoning": false,
@@ -1498,14 +1693,20 @@
     "family": "gpt-sol",
     "type": "chat",
     "description": "Near-Astra performance for complex coding, computer use, and professional work at a lower cost.",
-    "providers_count": 71,
+    "providers_count": 74,
     "limit": {
       "context": 1050000,
       "output": 128000
     },
     "modalities": {
-      "input": ["text", "image", "pdf"],
-      "output": ["text"]
+      "input": [
+        "text",
+        "image",
+        "pdf"
+      ],
+      "output": [
+        "text"
+      ]
     },
     "capabilities": {
       "reasoning": true,
@@ -1567,14 +1768,20 @@
     "family": "claude-sonnet",
     "type": "chat",
     "description": "Fast Claude model for everyday coding, agents, and knowledge work",
-    "providers_count": 76,
+    "providers_count": 78,
     "limit": {
       "context": 1000000,
       "output": 128000
     },
     "modalities": {
-      "input": ["text", "image", "pdf"],
-      "output": ["text"]
+      "input": [
+        "text",
+        "image",
+        "pdf"
+      ],
+      "output": [
+        "text"
+      ]
     },
     "capabilities": {
       "reasoning": true,
@@ -1618,8 +1825,14 @@
       "output": 524288
     },
     "modalities": {
-      "input": ["text", "image", "video"],
-      "output": ["text"]
+      "input": [
+        "text",
+        "image",
+        "video"
+      ],
+      "output": [
+        "text"
+      ]
     },
     "capabilities": {
       "reasoning": true,
@@ -1652,8 +1865,14 @@
       "output": 131072
     },
     "modalities": {
-      "input": ["text", "image", "video"],
-      "output": ["text"]
+      "input": [
+        "text",
+        "image",
+        "video"
+      ],
+      "output": [
+        "text"
+      ]
     },
     "capabilities": {
       "reasoning": true,
@@ -1684,14 +1903,20 @@
     "family": "gpt-sol",
     "type": "chat",
     "description": "OpenAI model for complex coding and agentic workflows",
-    "providers_count": 61,
+    "providers_count": 62,
     "limit": {
       "context": 1050000,
       "output": 128000
     },
     "modalities": {
-      "input": ["text", "image", "pdf"],
-      "output": ["text"]
+      "input": [
+        "text",
+        "image",
+        "pdf"
+      ],
+      "output": [
+        "text"
+      ]
     },
     "capabilities": {
       "reasoning": true,
@@ -1753,14 +1978,20 @@
     "family": "gpt-luna",
     "type": "chat",
     "description": "OpenAI's most efficient model for focused, high-volume tasks",
-    "providers_count": 69,
+    "providers_count": 71,
     "limit": {
       "context": 1050000,
       "output": 128000
     },
     "modalities": {
-      "input": ["text", "image", "pdf"],
-      "output": ["text"]
+      "input": [
+        "text",
+        "image",
+        "pdf"
+      ],
+      "output": [
+        "text"
+      ]
     },
     "capabilities": {
       "reasoning": true,
@@ -1822,14 +2053,20 @@
     "family": "claude-opus",
     "type": "chat",
     "description": "Claude model for long-running agentic coding and knowledge work",
-    "providers_count": 79,
+    "providers_count": 81,
     "limit": {
       "context": 1000000,
       "output": 128000
     },
     "modalities": {
-      "input": ["text", "image", "pdf"],
-      "output": ["text"]
+      "input": [
+        "text",
+        "image",
+        "pdf"
+      ],
+      "output": [
+        "text"
+      ]
     },
     "capabilities": {
       "reasoning": true,
@@ -1873,8 +2110,13 @@
       "output": 500000
     },
     "modalities": {
-      "input": ["text", "image"],
-      "output": ["text"]
+      "input": [
+        "text",
+        "image"
+      ],
+      "output": [
+        "text"
+      ]
     },
     "capabilities": {
       "reasoning": true,
@@ -1938,8 +2180,13 @@
       "output": null
     },
     "modalities": {
-      "input": ["text", "image"],
-      "output": ["image"]
+      "input": [
+        "text",
+        "image"
+      ],
+      "output": [
+        "image"
+      ]
     },
     "capabilities": {
       "reasoning": false,
@@ -1966,14 +2213,20 @@
     "family": "step",
     "type": "chat",
     "description": "StepFun's next-generation flagship base model for coding and professional knowledge work, with native text, image, and video input and a 1M-token context window",
-    "providers_count": 22,
+    "providers_count": 21,
     "limit": {
       "context": 1000000,
       "output": 65536
     },
     "modalities": {
-      "input": ["text", "image", "video"],
-      "output": ["text"]
+      "input": [
+        "text",
+        "image",
+        "video"
+      ],
+      "output": [
+        "text"
+      ]
     },
     "capabilities": {
       "reasoning": true,
@@ -2011,8 +2264,15 @@
       "output": 131072
     },
     "modalities": {
-      "input": ["text", "image", "video", "pdf"],
-      "output": ["text"]
+      "input": [
+        "text",
+        "image",
+        "video",
+        "pdf"
+      ],
+      "output": [
+        "text"
+      ]
     },
     "capabilities": {
       "reasoning": true,
@@ -2055,8 +2315,15 @@
       "output": 131072
     },
     "modalities": {
-      "input": ["text", "image", "audio", "video"],
-      "output": ["text"]
+      "input": [
+        "text",
+        "image",
+        "audio",
+        "video"
+      ],
+      "output": [
+        "text"
+      ]
     },
     "capabilities": {
       "reasoning": true,
@@ -2098,8 +2365,12 @@
       "output": null
     },
     "modalities": {
-      "input": ["audio"],
-      "output": ["text"]
+      "input": [
+        "audio"
+      ],
+      "output": [
+        "text"
+      ]
     },
     "capabilities": {
       "reasoning": false,
@@ -2132,8 +2403,14 @@
       "output": null
     },
     "modalities": {
-      "input": ["text", "image", "video"],
-      "output": ["text"]
+      "input": [
+        "text",
+        "image",
+        "video"
+      ],
+      "output": [
+        "text"
+      ]
     },
     "capabilities": {
       "reasoning": true,
@@ -2160,14 +2437,19 @@
     "family": "deepseek-flash",
     "type": "chat",
     "description": "DeepSeek V4.1 Flash model for reasoning and agentic coding",
-    "providers_count": 128,
+    "providers_count": 132,
     "limit": {
       "context": 1000000,
       "output": 384000
     },
     "modalities": {
-      "input": ["text", "image"],
-      "output": ["text"]
+      "input": [
+        "text",
+        "image"
+      ],
+      "output": [
+        "text"
+      ]
     },
     "capabilities": {
       "reasoning": true,
@@ -2204,8 +2486,13 @@
       "output": null
     },
     "modalities": {
-      "input": ["text", "image"],
-      "output": ["image"]
+      "input": [
+        "text",
+        "image"
+      ],
+      "output": [
+        "image"
+      ]
     },
     "capabilities": {
       "reasoning": false,
@@ -2238,8 +2525,13 @@
       "output": null
     },
     "modalities": {
-      "input": ["text", "image"],
-      "output": ["image"]
+      "input": [
+        "text",
+        "image"
+      ],
+      "output": [
+        "image"
+      ]
     },
     "capabilities": {
       "reasoning": false,
@@ -2272,8 +2564,14 @@
       "output": 128000
     },
     "modalities": {
-      "input": ["text", "image", "pdf"],
-      "output": ["text"]
+      "input": [
+        "text",
+        "image",
+        "pdf"
+      ],
+      "output": [
+        "text"
+      ]
     },
     "capabilities": {
       "reasoning": true,
@@ -2300,14 +2598,20 @@
     "family": "gpt-astra",
     "type": "chat",
     "description": "GPT-6 Astra is OpenAI's most capable model for complex reasoning, coding, computer use, research, and document creation.",
-    "providers_count": 72,
+    "providers_count": 73,
     "limit": {
       "context": 1050000,
       "output": 128000
     },
     "modalities": {
-      "input": ["text", "image", "pdf"],
-      "output": ["text"]
+      "input": [
+        "text",
+        "image",
+        "pdf"
+      ],
+      "output": [
+        "text"
+      ]
     },
     "capabilities": {
       "reasoning": true,
@@ -2375,8 +2679,15 @@
       "output": 131072
     },
     "modalities": {
-      "input": ["text", "image", "video", "pdf"],
-      "output": ["text"]
+      "input": [
+        "text",
+        "image",
+        "video",
+        "pdf"
+      ],
+      "output": [
+        "text"
+      ]
     },
     "capabilities": {
       "reasoning": true,
@@ -2407,14 +2718,22 @@
     "family": "gemini-flash",
     "type": "chat",
     "description": "Google's most intelligent Flash model, engineered for long-horizon software engineering, autonomous agents, and complex enterprise workflows",
-    "providers_count": 50,
+    "providers_count": 52,
     "limit": {
       "context": 1048576,
       "output": 65536
     },
     "modalities": {
-      "input": ["text", "image", "audio", "video", "pdf"],
-      "output": ["text"]
+      "input": [
+        "text",
+        "image",
+        "audio",
+        "video",
+        "pdf"
+      ],
+      "output": [
+        "text"
+      ]
     },
     "capabilities": {
       "reasoning": true,
@@ -2460,8 +2779,14 @@
       "output": 128000
     },
     "modalities": {
-      "input": ["text", "image", "pdf"],
-      "output": ["text"]
+      "input": [
+        "text",
+        "image",
+        "pdf"
+      ],
+      "output": [
+        "text"
+      ]
     },
     "capabilities": {
       "reasoning": true,
@@ -2488,14 +2813,20 @@
     "family": "claude-fable",
     "type": "chat",
     "description": "Claude model for demanding reasoning and long-horizon agentic work",
-    "providers_count": 62,
+    "providers_count": 64,
     "limit": {
       "context": 1000000,
       "output": 128000
     },
     "modalities": {
-      "input": ["text", "image", "pdf"],
-      "output": ["text"]
+      "input": [
+        "text",
+        "image",
+        "pdf"
+      ],
+      "output": [
+        "text"
+      ]
     },
     "capabilities": {
       "reasoning": true,
@@ -2539,8 +2870,13 @@
       "output": 384000
     },
     "modalities": {
-      "input": ["text", "image"],
-      "output": ["text"]
+      "input": [
+        "text",
+        "image"
+      ],
+      "output": [
+        "text"
+      ]
     },
     "capabilities": {
       "reasoning": true,
@@ -2577,8 +2913,12 @@
       "output": 65536
     },
     "modalities": {
-      "input": ["text"],
-      "output": ["text"]
+      "input": [
+        "text"
+      ],
+      "output": [
+        "text"
+      ]
     },
     "capabilities": {
       "reasoning": true,
@@ -2620,8 +2960,14 @@
       "output": 131072
     },
     "modalities": {
-      "input": ["text", "image", "video"],
-      "output": ["text"]
+      "input": [
+        "text",
+        "image",
+        "video"
+      ],
+      "output": [
+        "text"
+      ]
     },
     "capabilities": {
       "reasoning": true,
@@ -2654,8 +3000,14 @@
       "output": 57920
     },
     "modalities": {
-      "input": ["text", "image", "video"],
-      "output": ["video"]
+      "input": [
+        "text",
+        "image",
+        "video"
+      ],
+      "output": [
+        "video"
+      ]
     },
     "capabilities": {
       "reasoning": true,
@@ -2691,8 +3043,14 @@
       "output": 131072
     },
     "modalities": {
-      "input": ["text", "image", "video"],
-      "output": ["text"]
+      "input": [
+        "text",
+        "image",
+        "video"
+      ],
+      "output": [
+        "text"
+      ]
     },
     "capabilities": {
       "reasoning": true,
@@ -2712,9 +3070,10 @@
         "cache_write": 0.185547
       },
       "openrouter": {
-        "input": 0.15,
-        "output": 0.47,
-        "cache_read": 0.016
+        "input": 0.113,
+        "output": 0.382,
+        "cache_read": 0.014,
+        "cache_write": 0.177
       }
     },
     "knowledge": null,
@@ -2735,8 +3094,12 @@
       "output": null
     },
     "modalities": {
-      "input": ["audio"],
-      "output": ["text"]
+      "input": [
+        "audio"
+      ],
+      "output": [
+        "text"
+      ]
     },
     "capabilities": {
       "reasoning": false,
@@ -2763,14 +3126,21 @@
     "family": "glm-flash",
     "type": "chat",
     "description": "Native multimodal GLM model for efficient coding and long-horizon agent tasks",
-    "providers_count": 178,
+    "providers_count": 181,
     "limit": {
       "context": 1000000,
       "output": 131072
     },
     "modalities": {
-      "input": ["text", "image", "video", "pdf"],
-      "output": ["text"]
+      "input": [
+        "text",
+        "image",
+        "video",
+        "pdf"
+      ],
+      "output": [
+        "text"
+      ]
     },
     "capabilities": {
       "reasoning": true,
@@ -2790,8 +3160,8 @@
         "cache_write": 0
       },
       "openrouter": {
-        "input": 0.0356,
-        "output": 0.0815,
+        "input": 0.0399,
+        "output": 0.0784,
         "cache_read": 0.03
       }
     },
@@ -2813,8 +3183,12 @@
       "output": 384000
     },
     "modalities": {
-      "input": ["text"],
-      "output": ["text"]
+      "input": [
+        "text"
+      ],
+      "output": [
+        "text"
+      ]
     },
     "capabilities": {
       "reasoning": true,
@@ -2851,14 +3225,20 @@
     "family": "qwen",
     "type": "chat",
     "description": "Dense 27B vision-language model for coding, agent tasks, and image and video understanding",
-    "providers_count": 85,
+    "providers_count": 86,
     "limit": {
       "context": 262144,
       "output": 131072
     },
     "modalities": {
-      "input": ["text", "image", "video"],
-      "output": ["text"]
+      "input": [
+        "text",
+        "image",
+        "video"
+      ],
+      "output": [
+        "text"
+      ]
     },
     "capabilities": {
       "reasoning": true,
@@ -2889,14 +3269,18 @@
     "family": "glm",
     "type": "chat",
     "description": "Flagship GLM model for long-horizon coding, agents, and complex project delivery",
-    "providers_count": 194,
+    "providers_count": 196,
     "limit": {
       "context": 1000000,
       "output": 131072
     },
     "modalities": {
-      "input": ["text"],
-      "output": ["text"]
+      "input": [
+        "text"
+      ],
+      "output": [
+        "text"
+      ]
     },
     "capabilities": {
       "reasoning": true,
@@ -2939,8 +3323,16 @@
       "output": 65536
     },
     "modalities": {
-      "input": ["text", "image", "audio", "video", "pdf"],
-      "output": ["text"]
+      "input": [
+        "text",
+        "image",
+        "audio",
+        "video",
+        "pdf"
+      ],
+      "output": [
+        "text"
+      ]
     },
     "capabilities": {
       "reasoning": true,
@@ -2979,8 +3371,16 @@
       "output": 65536
     },
     "modalities": {
-      "input": ["text", "image", "audio", "video", "pdf"],
-      "output": ["text"]
+      "input": [
+        "text",
+        "image",
+        "audio",
+        "video",
+        "pdf"
+      ],
+      "output": [
+        "text"
+      ]
     },
     "capabilities": {
       "reasoning": true,
@@ -3020,14 +3420,18 @@
     "family": "qwen",
     "type": "chat",
     "description": "Open-weight sparse MoE (2.4T total, 95B active), the open-weight twin of Qwen3.8 Max for coding, research, complex reasoning, and agentic workflows",
-    "providers_count": 28,
+    "providers_count": 27,
     "limit": {
       "context": 262144,
       "output": 131072
     },
     "modalities": {
-      "input": ["text"],
-      "output": ["text"]
+      "input": [
+        "text"
+      ],
+      "output": [
+        "text"
+      ]
     },
     "capabilities": {
       "reasoning": true,
@@ -3064,8 +3468,13 @@
       "output": 500000
     },
     "modalities": {
-      "input": ["text", "image"],
-      "output": ["text"]
+      "input": [
+        "text",
+        "image"
+      ],
+      "output": [
+        "text"
+      ]
     },
     "capabilities": {
       "reasoning": true,
@@ -3129,8 +3538,13 @@
       "output": null
     },
     "modalities": {
-      "input": ["text", "image"],
-      "output": ["image"]
+      "input": [
+        "text",
+        "image"
+      ],
+      "output": [
+        "image"
+      ]
     },
     "capabilities": {
       "reasoning": false,
@@ -3163,8 +3577,13 @@
       "output": 128000
     },
     "modalities": {
-      "input": ["text", "image"],
-      "output": ["text"]
+      "input": [
+        "text",
+        "image"
+      ],
+      "output": [
+        "text"
+      ]
     },
     "capabilities": {
       "reasoning": true,
@@ -3197,14 +3616,21 @@
     "family": "qwen-max",
     "type": "chat",
     "description": "2.4-trillion-parameter MoE flagship for coding, professional work, multimodal understanding, and long-horizon agentic workflows",
-    "providers_count": 53,
+    "providers_count": 54,
     "limit": {
       "context": 1000000,
       "output": 131072
     },
     "modalities": {
-      "input": ["text", "image", "video", "pdf"],
-      "output": ["text"]
+      "input": [
+        "text",
+        "image",
+        "video",
+        "pdf"
+      ],
+      "output": [
+        "text"
+      ]
     },
     "capabilities": {
       "reasoning": true,
@@ -3237,14 +3663,18 @@
     "family": "deepseek-flash",
     "type": "chat",
     "description": "Official DeepSeek V4 Flash release with enhanced agentic capabilities and integrated DSpark speculative decoding",
-    "providers_count": 86,
+    "providers_count": 87,
     "limit": {
       "context": 1000000,
       "output": 384000
     },
     "modalities": {
-      "input": ["text"],
-      "output": ["text"]
+      "input": [
+        "text"
+      ],
+      "output": [
+        "text"
+      ]
     },
     "capabilities": {
       "reasoning": true,
@@ -3258,9 +3688,9 @@
     "pricing": {
       "official": null,
       "openrouter": {
-        "input": 0.06,
-        "output": 0.18,
-        "cache_read": 0.015
+        "input": 0.0458,
+        "output": 0.27,
+        "cache_read": 0.035
       }
     },
     "knowledge": "2025-05",
@@ -3275,14 +3705,20 @@
     "family": "claude-opus",
     "type": "chat",
     "description": "Strongest Claude Opus model for coding, agents, and professional work",
-    "providers_count": 69,
+    "providers_count": 71,
     "limit": {
       "context": 1000000,
       "output": 128000
     },
     "modalities": {
-      "input": ["text", "image", "pdf"],
-      "output": ["text"]
+      "input": [
+        "text",
+        "image",
+        "pdf"
+      ],
+      "output": [
+        "text"
+      ]
     },
     "capabilities": {
       "reasoning": true,
@@ -3326,8 +3762,16 @@
       "output": 65536
     },
     "modalities": {
-      "input": ["text", "image", "audio", "video", "pdf"],
-      "output": ["text"]
+      "input": [
+        "text",
+        "image",
+        "audio",
+        "video",
+        "pdf"
+      ],
+      "output": [
+        "text"
+      ]
     },
     "capabilities": {
       "reasoning": true,
@@ -3360,14 +3804,22 @@
     "family": "gemini-flash",
     "type": "chat",
     "description": "Fast Gemini model balancing multimodal reasoning, tool use, and cost",
-    "providers_count": 33,
+    "providers_count": 34,
     "limit": {
       "context": 1048576,
       "output": 65536
     },
     "modalities": {
-      "input": ["text", "image", "audio", "video", "pdf"],
-      "output": ["text"]
+      "input": [
+        "text",
+        "image",
+        "audio",
+        "video",
+        "pdf"
+      ],
+      "output": [
+        "text"
+      ]
     },
     "capabilities": {
       "reasoning": true,
@@ -3407,14 +3859,22 @@
     "family": "gemini-flash-lite",
     "type": "chat",
     "description": "Fast Gemini model balancing multimodal reasoning, tool use, and cost",
-    "providers_count": 38,
+    "providers_count": 40,
     "limit": {
       "context": 1048576,
       "output": 65536
     },
     "modalities": {
-      "input": ["text", "image", "audio", "video", "pdf"],
-      "output": ["text"]
+      "input": [
+        "text",
+        "image",
+        "audio",
+        "video",
+        "pdf"
+      ],
+      "output": [
+        "text"
+      ]
     },
     "capabilities": {
       "reasoning": true,
@@ -3460,8 +3920,14 @@
       "output": 131072
     },
     "modalities": {
-      "input": ["text", "image", "video"],
-      "output": ["text"]
+      "input": [
+        "text",
+        "image",
+        "video"
+      ],
+      "output": [
+        "text"
+      ]
     },
     "capabilities": {
       "reasoning": true,
@@ -3488,14 +3954,20 @@
     "family": "kimi",
     "type": "chat",
     "description": "Multimodal Kimi model with 1M context and always-on thinking for long-horizon agent work",
-    "providers_count": 141,
+    "providers_count": 142,
     "limit": {
       "context": 1048576,
       "output": 1048576
     },
     "modalities": {
-      "input": ["text", "image", "video"],
-      "output": ["text"]
+      "input": [
+        "text",
+        "image",
+        "video"
+      ],
+      "output": [
+        "text"
+      ]
     },
     "capabilities": {
       "reasoning": true,
@@ -3538,8 +4010,14 @@
       "output": 131072
     },
     "modalities": {
-      "input": ["text", "image", "video"],
-      "output": ["text"]
+      "input": [
+        "text",
+        "image",
+        "video"
+      ],
+      "output": [
+        "text"
+      ]
     },
     "capabilities": {
       "reasoning": true,
@@ -3621,14 +4099,20 @@
     "family": "gpt-terra",
     "type": "chat",
     "description": "Balanced GPT-5.6 model for capable, cost-efficient everyday work",
-    "providers_count": 74,
+    "providers_count": 76,
     "limit": {
       "context": 1050000,
       "output": 128000
     },
     "modalities": {
-      "input": ["text", "image", "pdf"],
-      "output": ["text"]
+      "input": [
+        "text",
+        "image",
+        "pdf"
+      ],
+      "output": [
+        "text"
+      ]
     },
     "capabilities": {
       "reasoning": true,
@@ -3690,14 +4174,20 @@
     "family": "gpt-sol",
     "type": "chat",
     "description": "Frontier GPT-5.6 model for complex professional work, coding, and agentic workflows",
-    "providers_count": 82,
+    "providers_count": 83,
     "limit": {
       "context": 1050000,
       "output": 128000
     },
     "modalities": {
-      "input": ["text", "image", "pdf"],
-      "output": ["text"]
+      "input": [
+        "text",
+        "image",
+        "pdf"
+      ],
+      "output": [
+        "text"
+      ]
     },
     "capabilities": {
       "reasoning": true,
@@ -3759,14 +4249,20 @@
     "family": "gpt-luna",
     "type": "chat",
     "description": "Cost-efficient GPT-5.6 model for fast, high-volume workloads",
-    "providers_count": 76,
+    "providers_count": 78,
     "limit": {
       "context": 1050000,
       "output": 128000
     },
     "modalities": {
-      "input": ["text", "image", "pdf"],
-      "output": ["text"]
+      "input": [
+        "text",
+        "image",
+        "pdf"
+      ],
+      "output": [
+        "text"
+      ]
     },
     "capabilities": {
       "reasoning": true,
@@ -3834,8 +4330,13 @@
       "output": 500000
     },
     "modalities": {
-      "input": ["text", "image"],
-      "output": ["text"]
+      "input": [
+        "text",
+        "image"
+      ],
+      "output": [
+        "text"
+      ]
     },
     "capabilities": {
       "reasoning": true,
@@ -3899,8 +4400,12 @@
       "output": 128000
     },
     "modalities": {
-      "input": ["text"],
-      "output": ["text"]
+      "input": [
+        "text"
+      ],
+      "output": [
+        "text"
+      ]
     },
     "capabilities": {
       "reasoning": true,
@@ -3936,14 +4441,22 @@
     "family": "nano-banana-lite",
     "type": "image",
     "description": "Fastest, most cost-efficient Gemini image model for high-volume 1K generation and editing",
-    "providers_count": 8,
+    "providers_count": 9,
     "limit": {
       "context": 65536,
       "output": 4096
     },
     "modalities": {
-      "input": ["text", "image", "video", "pdf"],
-      "output": ["text", "image"]
+      "input": [
+        "text",
+        "image",
+        "video",
+        "pdf"
+      ],
+      "output": [
+        "text",
+        "image"
+      ]
     },
     "capabilities": {
       "reasoning": true,
@@ -3983,8 +4496,14 @@
       "output": 57920
     },
     "modalities": {
-      "input": ["text", "image", "video"],
-      "output": ["video"]
+      "input": [
+        "text",
+        "image",
+        "video"
+      ],
+      "output": [
+        "video"
+      ]
     },
     "capabilities": {
       "reasoning": true,
@@ -4011,14 +4530,20 @@
     "family": "claude-sonnet",
     "type": "chat",
     "description": "Everyday Claude agent model for coding, planning, browsing, and general work",
-    "providers_count": 70,
+    "providers_count": 71,
     "limit": {
       "context": 1000000,
       "output": 128000
     },
     "modalities": {
-      "input": ["text", "image", "pdf"],
-      "output": ["text"]
+      "input": [
+        "text",
+        "image",
+        "pdf"
+      ],
+      "output": [
+        "text"
+      ]
     },
     "capabilities": {
       "reasoning": true,
@@ -4056,14 +4581,18 @@
     "family": "glm",
     "type": "chat",
     "description": "Open flagship GLM for long-horizon coding agents and million-token context work",
-    "providers_count": 123,
+    "providers_count": 124,
     "limit": {
       "context": 1000000,
       "output": 131072
     },
     "modalities": {
-      "input": ["text"],
-      "output": ["text"]
+      "input": [
+        "text"
+      ],
+      "output": [
+        "text"
+      ]
     },
     "capabilities": {
       "reasoning": true,
@@ -4106,8 +4635,14 @@
       "output": 262144
     },
     "modalities": {
-      "input": ["text", "image", "video"],
-      "output": ["text"]
+      "input": [
+        "text",
+        "image",
+        "video"
+      ],
+      "output": [
+        "text"
+      ]
     },
     "capabilities": {
       "reasoning": true,
@@ -4145,8 +4680,14 @@
       "output": 262144
     },
     "modalities": {
-      "input": ["text", "image", "video"],
-      "output": ["text"]
+      "input": [
+        "text",
+        "image",
+        "video"
+      ],
+      "output": [
+        "text"
+      ]
     },
     "capabilities": {
       "reasoning": true,
