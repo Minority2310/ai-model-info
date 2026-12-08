@@ -5,7 +5,7 @@ export default defineConfig({
   base: "/models/",
   plugins: [react()],
   fmt: {
-    ignorePatterns: ["dist/**"],
+    ignorePatterns: ["dist/**", "public/**"],
     sortPackageJson: true,
   },
   lint: {
