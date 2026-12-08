@@ -11,8 +11,9 @@
 - 数据 workflow 手动触发成功：run 48095714734，bot commit `ec781d2`。
 
 ### Workers Builds
-- 用户已于 2026-12-09 完成 Dashboard 连接（生产分支 `main`，Build `pnpm build`，Deploy `npx wrangler deploy`）。
-- 正在通过验证 commit 确认 push 触发自动部署；随后再验证 `update-data` 数据 commit 也触发部署。
+- 用户已于 2026-12-09 完成 Dashboard 连接（生产分支 `main`，Build `pnpm run build`，Deploy `npx wrangler deploy`，auto build 开启）。
+- 自动部署已验证：push `7f25e75` → build `b640ba70`（success，16:17–16:18Z）→ 部署 Version `0d9fdb0b`。
+- 数据 workflow 已验证提交权限（bot commit `ec781d2`）；同日重跑返回 “No data changes”，后续数据变更会走同一 push 自动部署路径。
 
 ### 注意
 - 首次路由生效有短暂传播延迟（首轮 curl 404，约 1 分钟后 200）。

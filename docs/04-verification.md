@@ -26,7 +26,7 @@
 | 桌面/移动端渲染无溢出、详情面板可用 | L2 | impeccable shot + ego-browser 目检 | 截图于 .impeccable/shots/ | ✅ |
 | workflow 手动触发并 commit | L2 | GitHub Actions | `gh workflow run update-data.yml` | ✅（run 48095714734，commit ec781d2） |
 | /models/ 线上可访问 | L2 | Workers 部署 | curl/截图生产 URL | ✅（页面/资源/数据 200） |
-| Workers Builds push 自动部署 | L2 | Workers Builds | push 后 Dashboard 部署记录 | ⏳ 待连接后验证 |
+| Workers Builds push 自动部署 | L2 | Workers Builds | push `7f25e75` → build `b640ba70` success → Version `0d9fdb0b` | ✅ |
 
 ## L3 触发说明
 
@@ -52,3 +52,5 @@
 | 2026-12-08 | npx wrangler deploy | 成功；routes 已创建；Version d19f1125 |
 | 2026-12-08 | curl 生产 URL | /models/ 200、JS/CSS/数据 200、/models 307、根路径 404 |
 | 2026-12-08 | gh workflow run update-data | 成功；bot commit ec781d2 |
+| 2026-12-09 | git push 7f25e75 | Workers Builds build b640ba70 成功，自动部署 Version 0d9fdb0b |
+| 2026-12-09 | gh workflow run update-data（重跑） | 成功；同日数据无变化，workflow 幂等跳过 commit |
