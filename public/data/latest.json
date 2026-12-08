@@ -13,14 +13,8 @@
       "output": 262144
     },
     "modalities": {
-      "input": [
-        "text",
-        "image",
-        "video"
-      ],
-      "output": [
-        "text"
-      ]
+      "input": ["text", "image", "video"],
+      "output": ["text"]
     },
     "capabilities": {
       "reasoning": true,
@@ -63,13 +57,8 @@
       "output": 262144
     },
     "modalities": {
-      "input": [
-        "text",
-        "image"
-      ],
-      "output": [
-        "text"
-      ]
+      "input": ["text", "image"],
+      "output": ["text"]
     },
     "capabilities": {
       "reasoning": true,
@@ -111,14 +100,8 @@
       "output": 65536
     },
     "modalities": {
-      "input": [
-        "text",
-        "image",
-        "video"
-      ],
-      "output": [
-        "text"
-      ]
+      "input": ["text", "image", "video"],
+      "output": ["text"]
     },
     "capabilities": {
       "reasoning": true,
@@ -160,12 +143,8 @@
       "output": 4096
     },
     "modalities": {
-      "input": [
-        "text"
-      ],
-      "output": [
-        "text"
-      ]
+      "input": ["text"],
+      "output": ["text"]
     },
     "capabilities": {
       "reasoning": false,
@@ -202,12 +181,8 @@
       "output": 4096
     },
     "modalities": {
-      "input": [
-        "text"
-      ],
-      "output": [
-        "text"
-      ]
+      "input": ["text"],
+      "output": ["text"]
     },
     "capabilities": {
       "reasoning": false,
@@ -244,12 +219,8 @@
       "output": 4096
     },
     "modalities": {
-      "input": [
-        "text"
-      ],
-      "output": [
-        "text"
-      ]
+      "input": ["text"],
+      "output": ["text"]
     },
     "capabilities": {
       "reasoning": false,
@@ -286,14 +257,8 @@
       "output": 128000
     },
     "modalities": {
-      "input": [
-        "text",
-        "image",
-        "pdf"
-      ],
-      "output": [
-        "text"
-      ]
+      "input": ["text", "image", "pdf"],
+      "output": ["text"]
     },
     "capabilities": {
       "reasoning": true,
@@ -344,14 +309,8 @@
       "output": 128000
     },
     "modalities": {
-      "input": [
-        "text",
-        "image",
-        "pdf"
-      ],
-      "output": [
-        "text"
-      ]
+      "input": ["text", "image", "pdf"],
+      "output": ["text"]
     },
     "capabilities": {
       "reasoning": true,
@@ -402,14 +361,8 @@
       "output": 128000
     },
     "modalities": {
-      "input": [
-        "text",
-        "image",
-        "pdf"
-      ],
-      "output": [
-        "text"
-      ]
+      "input": ["text", "image", "pdf"],
+      "output": ["text"]
     },
     "capabilities": {
       "reasoning": true,
@@ -458,14 +411,8 @@
       "output": 128000
     },
     "modalities": {
-      "input": [
-        "text",
-        "image",
-        "pdf"
-      ],
-      "output": [
-        "text"
-      ]
+      "input": ["text", "image", "pdf"],
+      "output": ["text"]
     },
     "capabilities": {
       "reasoning": true,
@@ -514,15 +461,8 @@
       "output": 131072
     },
     "modalities": {
-      "input": [
-        "text",
-        "image",
-        "video",
-        "pdf"
-      ],
-      "output": [
-        "text"
-      ]
+      "input": ["text", "image", "video", "pdf"],
+      "output": ["text"]
     },
     "capabilities": {
       "reasoning": true,
@@ -565,16 +505,8 @@
       "output": 65536
     },
     "modalities": {
-      "input": [
-        "text",
-        "image",
-        "audio",
-        "video",
-        "pdf"
-      ],
-      "output": [
-        "text"
-      ]
+      "input": ["text", "image", "audio", "video", "pdf"],
+      "output": ["text"]
     },
     "capabilities": {
       "reasoning": true,
@@ -620,14 +552,8 @@
       "output": 128000
     },
     "modalities": {
-      "input": [
-        "text",
-        "image",
-        "pdf"
-      ],
-      "output": [
-        "text"
-      ]
+      "input": ["text", "image", "pdf"],
+      "output": ["text"]
     },
     "capabilities": {
       "reasoning": true,
@@ -695,14 +621,8 @@
       "output": 128000
     },
     "modalities": {
-      "input": [
-        "text",
-        "image",
-        "pdf"
-      ],
-      "output": [
-        "text"
-      ]
+      "input": ["text", "image", "pdf"],
+      "output": ["text"]
     },
     "capabilities": {
       "reasoning": true,
@@ -770,15 +690,8 @@
       "output": 262144
     },
     "modalities": {
-      "input": [
-        "text",
-        "image",
-        "video",
-        "pdf"
-      ],
-      "output": [
-        "text"
-      ]
+      "input": ["text", "image", "video", "pdf"],
+      "output": ["text"]
     },
     "capabilities": {
       "reasoning": true,
@@ -822,13 +735,8 @@
       "output": 65536
     },
     "modalities": {
-      "input": [
-        "text",
-        "image"
-      ],
-      "output": [
-        "text"
-      ]
+      "input": ["text", "image"],
+      "output": ["text"]
     },
     "capabilities": {
       "reasoning": true,
@@ -870,16 +778,8 @@
       "output": 65536
     },
     "modalities": {
-      "input": [
-        "text",
-        "image",
-        "audio",
-        "video",
-        "pdf"
-      ],
-      "output": [
-        "text"
-      ]
+      "input": ["text", "image", "audio", "video", "pdf"],
+      "output": ["text"]
     },
     "capabilities": {
       "reasoning": true,
@@ -925,16 +825,8 @@
       "output": 65536
     },
     "modalities": {
-      "input": [
-        "text",
-        "image",
-        "audio",
-        "video",
-        "pdf"
-      ],
-      "output": [
-        "text"
-      ]
+      "input": ["text", "image", "audio", "video", "pdf"],
+      "output": ["text"]
     },
     "capabilities": {
       "reasoning": true,
@@ -980,14 +872,8 @@
       "output": 128000
     },
     "modalities": {
-      "input": [
-        "text",
-        "image",
-        "pdf"
-      ],
-      "output": [
-        "text"
-      ]
+      "input": ["text", "image", "pdf"],
+      "output": ["text"]
     },
     "capabilities": {
       "reasoning": true,
@@ -1031,13 +917,8 @@
       "output": 128000
     },
     "modalities": {
-      "input": [
-        "text",
-        "image"
-      ],
-      "output": [
-        "text"
-      ]
+      "input": ["text", "image"],
+      "output": ["text"]
     },
     "capabilities": {
       "reasoning": true,
@@ -1070,13 +951,8 @@
       "output": 65536
     },
     "modalities": {
-      "input": [
-        "text",
-        "image"
-      ],
-      "output": [
-        "text"
-      ]
+      "input": ["text", "image"],
+      "output": ["text"]
     },
     "capabilities": {
       "reasoning": true,
@@ -1118,15 +994,8 @@
       "output": 131072
     },
     "modalities": {
-      "input": [
-        "text",
-        "image",
-        "video",
-        "pdf"
-      ],
-      "output": [
-        "text"
-      ]
+      "input": ["text", "image", "video", "pdf"],
+      "output": ["text"]
     },
     "capabilities": {
       "reasoning": true,
@@ -1169,14 +1038,8 @@
       "output": 128000
     },
     "modalities": {
-      "input": [
-        "text",
-        "image",
-        "pdf"
-      ],
-      "output": [
-        "text"
-      ]
+      "input": ["text", "image", "pdf"],
+      "output": ["text"]
     },
     "capabilities": {
       "reasoning": true,
@@ -1244,14 +1107,8 @@
       "output": 1048576
     },
     "modalities": {
-      "input": [
-        "text",
-        "image",
-        "video"
-      ],
-      "output": [
-        "text"
-      ]
+      "input": ["text", "image", "video"],
+      "output": ["text"]
     },
     "capabilities": {
       "reasoning": true,
@@ -1290,14 +1147,8 @@
       "output": 1048576
     },
     "modalities": {
-      "input": [
-        "text",
-        "image",
-        "video"
-      ],
-      "output": [
-        "text"
-      ]
+      "input": ["text", "image", "video"],
+      "output": ["text"]
     },
     "capabilities": {
       "reasoning": true,
@@ -1340,14 +1191,8 @@
       "output": 524288
     },
     "modalities": {
-      "input": [
-        "text",
-        "image",
-        "video"
-      ],
-      "output": [
-        "text"
-      ]
+      "input": ["text", "image", "video"],
+      "output": ["text"]
     },
     "capabilities": {
       "reasoning": true,
@@ -1389,13 +1234,8 @@
       "output": 384000
     },
     "modalities": {
-      "input": [
-        "text",
-        "image"
-      ],
-      "output": [
-        "text"
-      ]
+      "input": ["text", "image"],
+      "output": ["text"]
     },
     "capabilities": {
       "reasoning": true,
@@ -1438,16 +1278,8 @@
       "output": 65536
     },
     "modalities": {
-      "input": [
-        "text",
-        "image",
-        "audio",
-        "video",
-        "pdf"
-      ],
-      "output": [
-        "text"
-      ]
+      "input": ["text", "image", "audio", "video", "pdf"],
+      "output": ["text"]
     },
     "capabilities": {
       "reasoning": true,
@@ -1493,14 +1325,8 @@
       "output": 128000
     },
     "modalities": {
-      "input": [
-        "text",
-        "image",
-        "pdf"
-      ],
-      "output": [
-        "text"
-      ]
+      "input": ["text", "image", "pdf"],
+      "output": ["text"]
     },
     "capabilities": {
       "reasoning": true,
@@ -1568,16 +1394,8 @@
       "output": 32768
     },
     "modalities": {
-      "input": [
-        "text",
-        "image",
-        "video",
-        "pdf"
-      ],
-      "output": [
-        "text",
-        "image"
-      ]
+      "input": ["text", "image", "video", "pdf"],
+      "output": ["text", "image"]
     },
     "capabilities": {
       "reasoning": true,
@@ -1618,16 +1436,8 @@
       "output": null
     },
     "modalities": {
-      "input": [
-        "text",
-        "image",
-        "audio",
-        "video"
-      ],
-      "output": [
-        "audio",
-        "video"
-      ]
+      "input": ["text", "image", "audio", "video"],
+      "output": ["audio", "video"]
     },
     "capabilities": {
       "reasoning": false,
@@ -1660,13 +1470,8 @@
       "output": null
     },
     "modalities": {
-      "input": [
-        "text",
-        "image"
-      ],
-      "output": [
-        "video"
-      ]
+      "input": ["text", "image"],
+      "output": ["video"]
     },
     "capabilities": {
       "reasoning": false,
@@ -1699,14 +1504,8 @@
       "output": 128000
     },
     "modalities": {
-      "input": [
-        "text",
-        "image",
-        "pdf"
-      ],
-      "output": [
-        "text"
-      ]
+      "input": ["text", "image", "pdf"],
+      "output": ["text"]
     },
     "capabilities": {
       "reasoning": true,
@@ -1774,14 +1573,8 @@
       "output": 128000
     },
     "modalities": {
-      "input": [
-        "text",
-        "image",
-        "pdf"
-      ],
-      "output": [
-        "text"
-      ]
+      "input": ["text", "image", "pdf"],
+      "output": ["text"]
     },
     "capabilities": {
       "reasoning": true,
@@ -1825,14 +1618,8 @@
       "output": 524288
     },
     "modalities": {
-      "input": [
-        "text",
-        "image",
-        "video"
-      ],
-      "output": [
-        "text"
-      ]
+      "input": ["text", "image", "video"],
+      "output": ["text"]
     },
     "capabilities": {
       "reasoning": true,
@@ -1865,14 +1652,8 @@
       "output": 131072
     },
     "modalities": {
-      "input": [
-        "text",
-        "image",
-        "video"
-      ],
-      "output": [
-        "text"
-      ]
+      "input": ["text", "image", "video"],
+      "output": ["text"]
     },
     "capabilities": {
       "reasoning": true,
@@ -1909,14 +1690,8 @@
       "output": 128000
     },
     "modalities": {
-      "input": [
-        "text",
-        "image",
-        "pdf"
-      ],
-      "output": [
-        "text"
-      ]
+      "input": ["text", "image", "pdf"],
+      "output": ["text"]
     },
     "capabilities": {
       "reasoning": true,
@@ -1984,14 +1759,8 @@
       "output": 128000
     },
     "modalities": {
-      "input": [
-        "text",
-        "image",
-        "pdf"
-      ],
-      "output": [
-        "text"
-      ]
+      "input": ["text", "image", "pdf"],
+      "output": ["text"]
     },
     "capabilities": {
       "reasoning": true,
@@ -2059,14 +1828,8 @@
       "output": 128000
     },
     "modalities": {
-      "input": [
-        "text",
-        "image",
-        "pdf"
-      ],
-      "output": [
-        "text"
-      ]
+      "input": ["text", "image", "pdf"],
+      "output": ["text"]
     },
     "capabilities": {
       "reasoning": true,
@@ -2110,13 +1873,8 @@
       "output": 500000
     },
     "modalities": {
-      "input": [
-        "text",
-        "image"
-      ],
-      "output": [
-        "text"
-      ]
+      "input": ["text", "image"],
+      "output": ["text"]
     },
     "capabilities": {
       "reasoning": true,
@@ -2180,13 +1938,8 @@
       "output": null
     },
     "modalities": {
-      "input": [
-        "text",
-        "image"
-      ],
-      "output": [
-        "image"
-      ]
+      "input": ["text", "image"],
+      "output": ["image"]
     },
     "capabilities": {
       "reasoning": false,
@@ -2219,14 +1972,8 @@
       "output": 65536
     },
     "modalities": {
-      "input": [
-        "text",
-        "image",
-        "video"
-      ],
-      "output": [
-        "text"
-      ]
+      "input": ["text", "image", "video"],
+      "output": ["text"]
     },
     "capabilities": {
       "reasoning": true,
@@ -2264,15 +2011,8 @@
       "output": 131072
     },
     "modalities": {
-      "input": [
-        "text",
-        "image",
-        "video",
-        "pdf"
-      ],
-      "output": [
-        "text"
-      ]
+      "input": ["text", "image", "video", "pdf"],
+      "output": ["text"]
     },
     "capabilities": {
       "reasoning": true,
@@ -2315,15 +2055,8 @@
       "output": 131072
     },
     "modalities": {
-      "input": [
-        "text",
-        "image",
-        "audio",
-        "video"
-      ],
-      "output": [
-        "text"
-      ]
+      "input": ["text", "image", "audio", "video"],
+      "output": ["text"]
     },
     "capabilities": {
       "reasoning": true,
@@ -2365,12 +2098,8 @@
       "output": null
     },
     "modalities": {
-      "input": [
-        "audio"
-      ],
-      "output": [
-        "text"
-      ]
+      "input": ["audio"],
+      "output": ["text"]
     },
     "capabilities": {
       "reasoning": false,
@@ -2403,14 +2132,8 @@
       "output": null
     },
     "modalities": {
-      "input": [
-        "text",
-        "image",
-        "video"
-      ],
-      "output": [
-        "text"
-      ]
+      "input": ["text", "image", "video"],
+      "output": ["text"]
     },
     "capabilities": {
       "reasoning": true,
@@ -2443,13 +2166,8 @@
       "output": 384000
     },
     "modalities": {
-      "input": [
-        "text",
-        "image"
-      ],
-      "output": [
-        "text"
-      ]
+      "input": ["text", "image"],
+      "output": ["text"]
     },
     "capabilities": {
       "reasoning": true,
@@ -2486,13 +2204,8 @@
       "output": null
     },
     "modalities": {
-      "input": [
-        "text",
-        "image"
-      ],
-      "output": [
-        "image"
-      ]
+      "input": ["text", "image"],
+      "output": ["image"]
     },
     "capabilities": {
       "reasoning": false,
@@ -2525,13 +2238,8 @@
       "output": null
     },
     "modalities": {
-      "input": [
-        "text",
-        "image"
-      ],
-      "output": [
-        "image"
-      ]
+      "input": ["text", "image"],
+      "output": ["image"]
     },
     "capabilities": {
       "reasoning": false,
@@ -2564,14 +2272,8 @@
       "output": 128000
     },
     "modalities": {
-      "input": [
-        "text",
-        "image",
-        "pdf"
-      ],
-      "output": [
-        "text"
-      ]
+      "input": ["text", "image", "pdf"],
+      "output": ["text"]
     },
     "capabilities": {
       "reasoning": true,
@@ -2604,14 +2306,8 @@
       "output": 128000
     },
     "modalities": {
-      "input": [
-        "text",
-        "image",
-        "pdf"
-      ],
-      "output": [
-        "text"
-      ]
+      "input": ["text", "image", "pdf"],
+      "output": ["text"]
     },
     "capabilities": {
       "reasoning": true,
@@ -2679,15 +2375,8 @@
       "output": 131072
     },
     "modalities": {
-      "input": [
-        "text",
-        "image",
-        "video",
-        "pdf"
-      ],
-      "output": [
-        "text"
-      ]
+      "input": ["text", "image", "video", "pdf"],
+      "output": ["text"]
     },
     "capabilities": {
       "reasoning": true,
@@ -2724,16 +2413,8 @@
       "output": 65536
     },
     "modalities": {
-      "input": [
-        "text",
-        "image",
-        "audio",
-        "video",
-        "pdf"
-      ],
-      "output": [
-        "text"
-      ]
+      "input": ["text", "image", "audio", "video", "pdf"],
+      "output": ["text"]
     },
     "capabilities": {
       "reasoning": true,
@@ -2779,14 +2460,8 @@
       "output": 128000
     },
     "modalities": {
-      "input": [
-        "text",
-        "image",
-        "pdf"
-      ],
-      "output": [
-        "text"
-      ]
+      "input": ["text", "image", "pdf"],
+      "output": ["text"]
     },
     "capabilities": {
       "reasoning": true,
@@ -2819,14 +2494,8 @@
       "output": 128000
     },
     "modalities": {
-      "input": [
-        "text",
-        "image",
-        "pdf"
-      ],
-      "output": [
-        "text"
-      ]
+      "input": ["text", "image", "pdf"],
+      "output": ["text"]
     },
     "capabilities": {
       "reasoning": true,
@@ -2870,13 +2539,8 @@
       "output": 384000
     },
     "modalities": {
-      "input": [
-        "text",
-        "image"
-      ],
-      "output": [
-        "text"
-      ]
+      "input": ["text", "image"],
+      "output": ["text"]
     },
     "capabilities": {
       "reasoning": true,
@@ -2913,12 +2577,8 @@
       "output": 65536
     },
     "modalities": {
-      "input": [
-        "text"
-      ],
-      "output": [
-        "text"
-      ]
+      "input": ["text"],
+      "output": ["text"]
     },
     "capabilities": {
       "reasoning": true,
@@ -2960,14 +2620,8 @@
       "output": 131072
     },
     "modalities": {
-      "input": [
-        "text",
-        "image",
-        "video"
-      ],
-      "output": [
-        "text"
-      ]
+      "input": ["text", "image", "video"],
+      "output": ["text"]
     },
     "capabilities": {
       "reasoning": true,
@@ -3000,14 +2654,8 @@
       "output": 57920
     },
     "modalities": {
-      "input": [
-        "text",
-        "image",
-        "video"
-      ],
-      "output": [
-        "video"
-      ]
+      "input": ["text", "image", "video"],
+      "output": ["video"]
     },
     "capabilities": {
       "reasoning": true,
@@ -3043,14 +2691,8 @@
       "output": 131072
     },
     "modalities": {
-      "input": [
-        "text",
-        "image",
-        "video"
-      ],
-      "output": [
-        "text"
-      ]
+      "input": ["text", "image", "video"],
+      "output": ["text"]
     },
     "capabilities": {
       "reasoning": true,
@@ -3094,12 +2736,8 @@
       "output": null
     },
     "modalities": {
-      "input": [
-        "audio"
-      ],
-      "output": [
-        "text"
-      ]
+      "input": ["audio"],
+      "output": ["text"]
     },
     "capabilities": {
       "reasoning": false,
@@ -3132,15 +2770,8 @@
       "output": 131072
     },
     "modalities": {
-      "input": [
-        "text",
-        "image",
-        "video",
-        "pdf"
-      ],
-      "output": [
-        "text"
-      ]
+      "input": ["text", "image", "video", "pdf"],
+      "output": ["text"]
     },
     "capabilities": {
       "reasoning": true,
@@ -3183,12 +2814,8 @@
       "output": 384000
     },
     "modalities": {
-      "input": [
-        "text"
-      ],
-      "output": [
-        "text"
-      ]
+      "input": ["text"],
+      "output": ["text"]
     },
     "capabilities": {
       "reasoning": true,
@@ -3231,14 +2858,8 @@
       "output": 131072
     },
     "modalities": {
-      "input": [
-        "text",
-        "image",
-        "video"
-      ],
-      "output": [
-        "text"
-      ]
+      "input": ["text", "image", "video"],
+      "output": ["text"]
     },
     "capabilities": {
       "reasoning": true,
@@ -3275,12 +2896,8 @@
       "output": 131072
     },
     "modalities": {
-      "input": [
-        "text"
-      ],
-      "output": [
-        "text"
-      ]
+      "input": ["text"],
+      "output": ["text"]
     },
     "capabilities": {
       "reasoning": true,
@@ -3323,16 +2940,8 @@
       "output": 65536
     },
     "modalities": {
-      "input": [
-        "text",
-        "image",
-        "audio",
-        "video",
-        "pdf"
-      ],
-      "output": [
-        "text"
-      ]
+      "input": ["text", "image", "audio", "video", "pdf"],
+      "output": ["text"]
     },
     "capabilities": {
       "reasoning": true,
@@ -3371,16 +2980,8 @@
       "output": 65536
     },
     "modalities": {
-      "input": [
-        "text",
-        "image",
-        "audio",
-        "video",
-        "pdf"
-      ],
-      "output": [
-        "text"
-      ]
+      "input": ["text", "image", "audio", "video", "pdf"],
+      "output": ["text"]
     },
     "capabilities": {
       "reasoning": true,
@@ -3426,12 +3027,8 @@
       "output": 131072
     },
     "modalities": {
-      "input": [
-        "text"
-      ],
-      "output": [
-        "text"
-      ]
+      "input": ["text"],
+      "output": ["text"]
     },
     "capabilities": {
       "reasoning": true,
@@ -3468,13 +3065,8 @@
       "output": 500000
     },
     "modalities": {
-      "input": [
-        "text",
-        "image"
-      ],
-      "output": [
-        "text"
-      ]
+      "input": ["text", "image"],
+      "output": ["text"]
     },
     "capabilities": {
       "reasoning": true,
@@ -3538,13 +3130,8 @@
       "output": null
     },
     "modalities": {
-      "input": [
-        "text",
-        "image"
-      ],
-      "output": [
-        "image"
-      ]
+      "input": ["text", "image"],
+      "output": ["image"]
     },
     "capabilities": {
       "reasoning": false,
@@ -3577,13 +3164,8 @@
       "output": 128000
     },
     "modalities": {
-      "input": [
-        "text",
-        "image"
-      ],
-      "output": [
-        "text"
-      ]
+      "input": ["text", "image"],
+      "output": ["text"]
     },
     "capabilities": {
       "reasoning": true,
@@ -3622,15 +3204,8 @@
       "output": 131072
     },
     "modalities": {
-      "input": [
-        "text",
-        "image",
-        "video",
-        "pdf"
-      ],
-      "output": [
-        "text"
-      ]
+      "input": ["text", "image", "video", "pdf"],
+      "output": ["text"]
     },
     "capabilities": {
       "reasoning": true,
@@ -3669,12 +3244,8 @@
       "output": 384000
     },
     "modalities": {
-      "input": [
-        "text"
-      ],
-      "output": [
-        "text"
-      ]
+      "input": ["text"],
+      "output": ["text"]
     },
     "capabilities": {
       "reasoning": true,
@@ -3711,14 +3282,8 @@
       "output": 128000
     },
     "modalities": {
-      "input": [
-        "text",
-        "image",
-        "pdf"
-      ],
-      "output": [
-        "text"
-      ]
+      "input": ["text", "image", "pdf"],
+      "output": ["text"]
     },
     "capabilities": {
       "reasoning": true,
@@ -3762,16 +3327,8 @@
       "output": 65536
     },
     "modalities": {
-      "input": [
-        "text",
-        "image",
-        "audio",
-        "video",
-        "pdf"
-      ],
-      "output": [
-        "text"
-      ]
+      "input": ["text", "image", "audio", "video", "pdf"],
+      "output": ["text"]
     },
     "capabilities": {
       "reasoning": true,
@@ -3810,16 +3367,8 @@
       "output": 65536
     },
     "modalities": {
-      "input": [
-        "text",
-        "image",
-        "audio",
-        "video",
-        "pdf"
-      ],
-      "output": [
-        "text"
-      ]
+      "input": ["text", "image", "audio", "video", "pdf"],
+      "output": ["text"]
     },
     "capabilities": {
       "reasoning": true,
@@ -3865,16 +3414,8 @@
       "output": 65536
     },
     "modalities": {
-      "input": [
-        "text",
-        "image",
-        "audio",
-        "video",
-        "pdf"
-      ],
-      "output": [
-        "text"
-      ]
+      "input": ["text", "image", "audio", "video", "pdf"],
+      "output": ["text"]
     },
     "capabilities": {
       "reasoning": true,
@@ -3920,14 +3461,8 @@
       "output": 131072
     },
     "modalities": {
-      "input": [
-        "text",
-        "image",
-        "video"
-      ],
-      "output": [
-        "text"
-      ]
+      "input": ["text", "image", "video"],
+      "output": ["text"]
     },
     "capabilities": {
       "reasoning": true,
@@ -3960,14 +3495,8 @@
       "output": 1048576
     },
     "modalities": {
-      "input": [
-        "text",
-        "image",
-        "video"
-      ],
-      "output": [
-        "text"
-      ]
+      "input": ["text", "image", "video"],
+      "output": ["text"]
     },
     "capabilities": {
       "reasoning": true,
@@ -4010,14 +3539,8 @@
       "output": 131072
     },
     "modalities": {
-      "input": [
-        "text",
-        "image",
-        "video"
-      ],
-      "output": [
-        "text"
-      ]
+      "input": ["text", "image", "video"],
+      "output": ["text"]
     },
     "capabilities": {
       "reasoning": true,
@@ -4105,14 +3628,8 @@
       "output": 128000
     },
     "modalities": {
-      "input": [
-        "text",
-        "image",
-        "pdf"
-      ],
-      "output": [
-        "text"
-      ]
+      "input": ["text", "image", "pdf"],
+      "output": ["text"]
     },
     "capabilities": {
       "reasoning": true,
@@ -4180,14 +3697,8 @@
       "output": 128000
     },
     "modalities": {
-      "input": [
-        "text",
-        "image",
-        "pdf"
-      ],
-      "output": [
-        "text"
-      ]
+      "input": ["text", "image", "pdf"],
+      "output": ["text"]
     },
     "capabilities": {
       "reasoning": true,
@@ -4255,14 +3766,8 @@
       "output": 128000
     },
     "modalities": {
-      "input": [
-        "text",
-        "image",
-        "pdf"
-      ],
-      "output": [
-        "text"
-      ]
+      "input": ["text", "image", "pdf"],
+      "output": ["text"]
     },
     "capabilities": {
       "reasoning": true,
@@ -4330,13 +3835,8 @@
       "output": 500000
     },
     "modalities": {
-      "input": [
-        "text",
-        "image"
-      ],
-      "output": [
-        "text"
-      ]
+      "input": ["text", "image"],
+      "output": ["text"]
     },
     "capabilities": {
       "reasoning": true,
@@ -4400,12 +3900,8 @@
       "output": 128000
     },
     "modalities": {
-      "input": [
-        "text"
-      ],
-      "output": [
-        "text"
-      ]
+      "input": ["text"],
+      "output": ["text"]
     },
     "capabilities": {
       "reasoning": true,
@@ -4447,16 +3943,8 @@
       "output": 4096
     },
     "modalities": {
-      "input": [
-        "text",
-        "image",
-        "video",
-        "pdf"
-      ],
-      "output": [
-        "text",
-        "image"
-      ]
+      "input": ["text", "image", "video", "pdf"],
+      "output": ["text", "image"]
     },
     "capabilities": {
       "reasoning": true,
@@ -4496,14 +3984,8 @@
       "output": 57920
     },
     "modalities": {
-      "input": [
-        "text",
-        "image",
-        "video"
-      ],
-      "output": [
-        "video"
-      ]
+      "input": ["text", "image", "video"],
+      "output": ["video"]
     },
     "capabilities": {
       "reasoning": true,
@@ -4536,14 +4018,8 @@
       "output": 128000
     },
     "modalities": {
-      "input": [
-        "text",
-        "image",
-        "pdf"
-      ],
-      "output": [
-        "text"
-      ]
+      "input": ["text", "image", "pdf"],
+      "output": ["text"]
     },
     "capabilities": {
       "reasoning": true,
@@ -4587,12 +4063,8 @@
       "output": 131072
     },
     "modalities": {
-      "input": [
-        "text"
-      ],
-      "output": [
-        "text"
-      ]
+      "input": ["text"],
+      "output": ["text"]
     },
     "capabilities": {
       "reasoning": true,
@@ -4635,14 +4107,8 @@
       "output": 262144
     },
     "modalities": {
-      "input": [
-        "text",
-        "image",
-        "video"
-      ],
-      "output": [
-        "text"
-      ]
+      "input": ["text", "image", "video"],
+      "output": ["text"]
     },
     "capabilities": {
       "reasoning": true,
@@ -4680,14 +4146,8 @@
       "output": 262144
     },
     "modalities": {
-      "input": [
-        "text",
-        "image",
-        "video"
-      ],
-      "output": [
-        "text"
-      ]
+      "input": ["text", "image", "video"],
+      "output": ["text"]
     },
     "capabilities": {
       "reasoning": true,

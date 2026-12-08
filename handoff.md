@@ -6,7 +6,7 @@
 - GitHub 公开仓库：https://github.com/Minority2310/ai-model-info（homepage 指向生产 URL）。
 - 初始提交 `eda478f`；CI 通过；Actions 默认权限已设为 read/write。
 - `wrangler.jsonc` 增加 `assets.base_path="/models"` 与两条路由；`wrangler@4.171.1` 固定；`packageManager pnpm@12.26.0`；`.nvmrc=24`。
-- 首次部署成功：Worker `ai-model-info`，Version `d19f1125-6673-45c0-8ed3-b3ddafecd462`；路由已创建。
+- 首次部署成功：Worker `ai-model-info`，Version `d19f1125-6673-45c0-8ed3-b3ddafecd462`；数据更新后重新部署 Version `103a1699-0425-48f8-af5c-84be0c561802`。
 - 线上验收：`/models/` 200、JS/CSS/data 200、`/models` 307、根路径仍 404。
 - 数据 workflow 手动触发成功：run 48095714734，bot commit `ec781d2`。
 

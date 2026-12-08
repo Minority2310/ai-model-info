@@ -51,6 +51,7 @@
 |---|---|---|---|
 | 本地一键启动 | 2026-12-07 | pnpm build + preview，/models/ 页面/筛选/详情/移动端截图验证通过 | agent |
 | 首次生产部署 | 2026-12-08 | `npx wrangler deploy` 成功；Version `d19f1125-6673-45c0-8ed3-b3ddafecd462`；两条路由已创建 | agent |
+| 数据更新后部署 | 2026-12-08 | 同步 `ec781d2` 数据后重新部署；Version `103a1699-0425-48f8-af5c-84be0c561802` | agent |
 | 线上验收 | 2026-12-08 | `/models/` 200、JS/CSS/数据 200、`/models` 307、根路径仍 404 | agent |
 | Workers Builds | 待执行 | Dashboard 连接仓库后，push 自动部署 | 用户 |
 | 回滚 | 待执行 | Dashboard Deployments 回滚（回滚步骤） | 用户 |
