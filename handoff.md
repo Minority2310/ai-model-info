@@ -10,9 +10,9 @@
 - 线上验收：`/models/` 200、JS/CSS/data 200、`/models` 307、根路径仍 404。
 - 数据 workflow 手动触发成功：run 48095714734，bot commit `ec781d2`。
 
-### 待用户完成
-- Workers Builds 连接：Dashboard → Workers & Pages → `ai-model-info` → Settings → Build → Connect Git repository；生产分支 `main`；Build `pnpm build`；Deploy `npx wrangler deploy`。
-- 连接后推送任意 commit 验证自动部署；再触发 `update-data` 验证数据 commit 也触发部署。
+### Workers Builds
+- 用户已于 2026-12-09 完成 Dashboard 连接（生产分支 `main`，Build `pnpm build`，Deploy `npx wrangler deploy`）。
+- 正在通过验证 commit 确认 push 触发自动部署；随后再验证 `update-data` 数据 commit 也触发部署。
 
 ### 注意
 - 首次路由生效有短暂传播延迟（首轮 curl 404，约 1 分钟后 200）。

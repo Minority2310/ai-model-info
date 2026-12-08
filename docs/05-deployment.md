@@ -2,7 +2,7 @@
 
 > 项目：ai-model-info
 > 阶段：G5
-> 状态：已上线（2026-12-08）；Workers Builds 连接待用户完成
+> 状态：已上线；Workers Builds 已连接（2026-12-09），自动部署验证中
 
 ## 开发环境
 
@@ -53,7 +53,7 @@
 | 首次生产部署 | 2026-12-08 | `npx wrangler deploy` 成功；Version `d19f1125-6673-45c0-8ed3-b3ddafecd462`；两条路由已创建 | agent |
 | 数据更新后部署 | 2026-12-08 | 同步 `ec781d2` 数据后重新部署；Version `103a1699-0425-48f8-af5c-84be0c561802` | agent |
 | 线上验收 | 2026-12-08 | `/models/` 200、JS/CSS/数据 200、`/models` 307、根路径仍 404 | agent |
-| Workers Builds | 待执行 | Dashboard 连接仓库后，push 自动部署 | 用户 |
+| Workers Builds | 2026-12-09 | 用户已完成 Dashboard 连接；等待 push 触发首次自动部署 | 用户 |
 | 回滚 | 待执行 | Dashboard Deployments 回滚（回滚步骤） | 用户 |
 
 ## 上线步骤
@@ -62,7 +62,7 @@
 2. 数据 workflow 权限（已完成）：Actions 默认权限设为 read/write，`update-data` 可用内置 token 提交数据。
 3. 首次部署（已完成）：`npx wrangler deploy` 创建 Worker 并应用两条 `/models` 路由。
 4. 线上验收（已完成）：页面、静态资源、`latest.json` 均为 200；根路径保持原行为。
-5. 连接 Workers Builds（待用户）：Cloudflare Dashboard → Workers & Pages → `ai-model-info` → Settings → Build → Connect Git repository；选择 `Minority2310/ai-model-info`；生产分支 `main`；Build command `pnpm build`；Deploy command `npx wrangler deploy`；保存后触发一次部署。
+5. 连接 Workers Builds（已完成 2026-12-09）：Cloudflare Dashboard → Workers & Pages → `ai-model-info` → Settings → Build → Connect Git repository；选择 `Minority2310/ai-model-info`；生产分支 `main`；Build command `pnpm build`；Deploy command `npx wrangler deploy`。
 6. 自动部署终验（待用户完成后）：推送任意 commit，确认 Workers Builds 生成新部署；再手动运行 `update-data`，确认 bot 数据 commit 也触发部署。
 
 ## 回滚步骤
