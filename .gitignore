@@ -1,0 +1,14 @@
+node_modules/
+dist/
+coverage/
+.next/
+out/
+*.tsbuildinfo
+.env
+*.log
+.DS_Store
+.impeccable/shots/
+.impeccable/review/
+.impeccable/mocks/
+.impeccable/config.local.json
+.wrangler/

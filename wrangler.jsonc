@@ -1,0 +1,16 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "ai-model-info",
+  "compatibility_date": "2026-12-01",
+  "assets": {
+    "directory": "./dist",
+    "base_path": "/models",
+  },
+  "routes": [
+    { "pattern": "agent.minority2310.com/models", "zone_name": "minority2310.com" },
+    { "pattern": "agent.minority2310.com/models/*", "zone_name": "minority2310.com" },
+  ],
+  "observability": {
+    "enabled": true,
+  },
+}
