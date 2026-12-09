@@ -7,7 +7,7 @@
     "family": "qwen",
     "type": "chat",
     "description": "Qwen 4 small MoE (35B total, 3B active) with vision, tool calling and reasoning",
-    "providers_count": 25,
+    "providers_count": 28,
     "limit": {
       "context": 1048576,
       "output": 262144
@@ -40,9 +40,9 @@
         "cache_write": 0.074923
       },
       "openrouter": {
-        "input": 0.06,
-        "output": 0.36,
-        "cache_read": 0.003
+        "input": 0.039,
+        "output": 0.29,
+        "cache_read": 0.002925
       }
     },
     "knowledge": null,
@@ -2309,7 +2309,7 @@
     "family": "qwen-omni-flash",
     "type": "chat",
     "description": "Qwen omni model for text, vision, audio, and multimodal agent tasks",
-    "providers_count": 14,
+    "providers_count": 15,
     "limit": {
       "context": 1000000,
       "output": 131072
@@ -2437,7 +2437,7 @@
     "family": "deepseek-flash",
     "type": "chat",
     "description": "DeepSeek V4.1 Flash model for reasoning and agentic coding",
-    "providers_count": 132,
+    "providers_count": 133,
     "limit": {
       "context": 1000000,
       "output": 384000
@@ -2463,9 +2463,9 @@
     "pricing": {
       "official": null,
       "openrouter": {
-        "input": 0.0503,
+        "input": 0.12,
         "output": 0.48,
-        "cache_read": 0.018
+        "cache_read": 0.0024
       }
     },
     "knowledge": "2025-05",
@@ -2907,7 +2907,7 @@
     "family": "hy",
     "type": "chat",
     "description": "A next-generation productivity model with significantly enhanced Agent and complex task execution capabilities.",
-    "providers_count": 17,
+    "providers_count": 16,
     "limit": {
       "context": 1048576,
       "output": 65536
@@ -3160,9 +3160,9 @@
         "cache_write": 0
       },
       "openrouter": {
-        "input": 0.0399,
-        "output": 0.0784,
-        "cache_read": 0.03
+        "input": 0.042,
+        "output": 0.184,
+        "cache_read": 0.041
       }
     },
     "knowledge": null,
@@ -3208,7 +3208,7 @@
         "cache_read": 0.022
       },
       "openrouter": {
-        "input": 0.3,
+        "input": 0.2956,
         "output": 4.4,
         "cache_read": 0.3
       }
@@ -3225,7 +3225,7 @@
     "family": "qwen",
     "type": "chat",
     "description": "Dense 27B vision-language model for coding, agent tasks, and image and video understanding",
-    "providers_count": 86,
+    "providers_count": 88,
     "limit": {
       "context": 262144,
       "output": 131072
@@ -3252,9 +3252,9 @@
     "pricing": {
       "official": null,
       "openrouter": {
-        "input": 0.06,
-        "output": 1.96,
-        "cache_read": 0.059
+        "input": 0.034,
+        "output": 1.25,
+        "cache_read": 0.01632
       }
     },
     "knowledge": null,
