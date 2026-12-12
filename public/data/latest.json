@@ -1,5 +1,82 @@
 [
   {
+    "id": "openai/gpt-6.3-astra",
+    "name": "GPT-6.3 Astra",
+    "lab": "openai",
+    "lab_name": "OpenAI",
+    "family": "gpt-astra",
+    "type": "chat",
+    "description": "OpenAI's flagship reasoning model for complex coding, visual design, research and professional work, with native audio understanding.",
+    "providers_count": 16,
+    "limit": {
+      "context": 1050000,
+      "output": 128000
+    },
+    "modalities": {
+      "input": [
+        "text",
+        "image",
+        "audio",
+        "pdf"
+      ],
+      "output": [
+        "text"
+      ]
+    },
+    "capabilities": {
+      "reasoning": true,
+      "tool_call": true,
+      "temperature": false
+    },
+    "weights": {
+      "open": false,
+      "url": null
+    },
+    "pricing": {
+      "official": {
+        "provider": "openai",
+        "input": 8,
+        "output": 40,
+        "cache_read": 0.4,
+        "cache_write": 10,
+        "input_audio": 8,
+        "tiers": [
+          {
+            "input": 16,
+            "output": 60,
+            "cache_read": 0.8,
+            "cache_write": 20,
+            "tier": {
+              "type": "context",
+              "size": 272000
+            }
+          }
+        ]
+      },
+      "openrouter": {
+        "input": 8,
+        "output": 40,
+        "cache_read": 0.4,
+        "cache_write": 10,
+        "tiers": [
+          {
+            "input": 16,
+            "output": 60,
+            "cache_read": 0.8,
+            "cache_write": 20,
+            "tier": {
+              "type": "context",
+              "size": 272000
+            }
+          }
+        ]
+      }
+    },
+    "knowledge": "2026-05",
+    "release_date": "2026-12-11",
+    "last_updated": "2026-12-11"
+  },
+  {
     "id": "alibaba/qwen4-35b-a3b",
     "name": "Qwen4 35B-A3B",
     "lab": "alibaba",
@@ -7,7 +84,7 @@
     "family": "qwen",
     "type": "chat",
     "description": "Qwen 4 small MoE (35B total, 3B active) with vision, tool calling and reasoning",
-    "providers_count": 29,
+    "providers_count": 30,
     "limit": {
       "context": 1048576,
       "output": 262144
@@ -40,9 +117,9 @@
         "cache_write": 0.074923
       },
       "openrouter": {
-        "input": 0.06,
-        "output": 0.36,
-        "cache_read": 0.003
+        "input": 0.024,
+        "output": 0.144,
+        "cache_read": 0.0012
       }
     },
     "knowledge": null,
@@ -508,7 +585,7 @@
     "family": "glm",
     "type": "chat",
     "description": "Multimodal GLM flagship model for coding, agents, and complex project delivery",
-    "providers_count": 47,
+    "providers_count": 48,
     "limit": {
       "context": 1000000,
       "output": 131072
@@ -1383,7 +1460,7 @@
     "family": "deepseek-flash",
     "type": "chat",
     "description": "October 17 update of DeepSeek V4.1 Flash with improved reasoning, coding, agentic tasks, and visual understanding",
-    "providers_count": 179,
+    "providers_count": 180,
     "limit": {
       "context": 1000000,
       "output": 384000
@@ -2463,9 +2540,9 @@
     "pricing": {
       "official": null,
       "openrouter": {
-        "input": 0.12,
+        "input": 0.05,
         "output": 0.48,
-        "cache_read": 0.0024
+        "cache_read": 0.018
       }
     },
     "knowledge": "2025-05",
@@ -2703,7 +2780,8 @@
       "openrouter": {
         "input": 2,
         "output": 6,
-        "cache_read": 0.25
+        "cache_read": 0.25,
+        "cache_write": 2.5
       }
     },
     "knowledge": null,
@@ -3066,10 +3144,10 @@
         "cache_write": 0.185547
       },
       "openrouter": {
-        "input": 0.113,
-        "output": 0.382,
-        "cache_read": 0.014,
-        "cache_write": 0.177
+        "input": 0.15,
+        "output": 0.47,
+        "cache_read": 0.016,
+        "cache_write": 0.2
       }
     },
     "knowledge": null,
@@ -3156,9 +3234,9 @@
         "cache_write": 0
       },
       "openrouter": {
-        "input": 0.105,
-        "output": 0.34,
-        "cache_read": 0.02
+        "input": 0.08,
+        "output": 0.5,
+        "cache_read": 0.012
       }
     },
     "knowledge": null,
@@ -3249,8 +3327,8 @@
       "official": null,
       "openrouter": {
         "input": 0.06,
-        "output": 1.96,
-        "cache_read": 0.059
+        "output": 1.25,
+        "cache_read": 0.01632
       }
     },
     "knowledge": null,
@@ -3855,7 +3933,7 @@
     "family": "gemini-flash-lite",
     "type": "chat",
     "description": "Fast Gemini model balancing multimodal reasoning, tool use, and cost",
-    "providers_count": 41,
+    "providers_count": 42,
     "limit": {
       "context": 1048576,
       "output": 65536
