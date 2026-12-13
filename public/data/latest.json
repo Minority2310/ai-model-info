@@ -1,5 +1,64 @@
 [
   {
+    "id": "openai/gpt-6.3-astra-healthcare",
+    "name": "GPT-6.3 Astra Healthcare",
+    "lab": "openai",
+    "lab_name": "OpenAI",
+    "family": "gpt-astra",
+    "type": "chat",
+    "description": "GPT-6.3 Astra paired with a harness tailored to clinical questions; its web search uses a dedicated index of medical sources.",
+    "providers_count": 2,
+    "limit": {
+      "context": 1050000,
+      "output": 128000
+    },
+    "modalities": {
+      "input": [
+        "text",
+        "image",
+        "audio",
+        "pdf"
+      ],
+      "output": [
+        "text"
+      ]
+    },
+    "capabilities": {
+      "reasoning": true,
+      "tool_call": true,
+      "temperature": false
+    },
+    "weights": {
+      "open": false,
+      "url": null
+    },
+    "pricing": {
+      "official": {
+        "provider": "openai",
+        "input": 8,
+        "output": 40,
+        "cache_read": 0.4,
+        "cache_write": 10,
+        "tiers": [
+          {
+            "input": 16,
+            "output": 60,
+            "cache_read": 0.8,
+            "cache_write": 20,
+            "tier": {
+              "type": "context",
+              "size": 272000
+            }
+          }
+        ]
+      },
+      "openrouter": null
+    },
+    "knowledge": "2026-05",
+    "release_date": "2026-12-11",
+    "last_updated": "2026-12-11"
+  },
+  {
     "id": "openai/gpt-6.3-astra",
     "name": "GPT-6.3 Astra",
     "lab": "openai",
@@ -7,7 +66,7 @@
     "family": "gpt-astra",
     "type": "chat",
     "description": "OpenAI's flagship reasoning model for complex coding, visual design, research and professional work, with native audio understanding.",
-    "providers_count": 16,
+    "providers_count": 24,
     "limit": {
       "context": 1050000,
       "output": 128000
@@ -77,6 +136,122 @@
     "last_updated": "2026-12-11"
   },
   {
+    "id": "openai/gpt-6.1-terra-healthcare",
+    "name": "GPT-6.1 Terra Healthcare",
+    "lab": "openai",
+    "lab_name": "OpenAI",
+    "family": "gpt-terra",
+    "type": "chat",
+    "description": "GPT-6.1 Terra paired with a harness tailored to clinical questions; its web search uses a dedicated index of medical sources.",
+    "providers_count": 2,
+    "limit": {
+      "context": 1050000,
+      "output": 128000
+    },
+    "modalities": {
+      "input": [
+        "text",
+        "image",
+        "pdf"
+      ],
+      "output": [
+        "text"
+      ]
+    },
+    "capabilities": {
+      "reasoning": true,
+      "tool_call": true,
+      "temperature": true
+    },
+    "weights": {
+      "open": false,
+      "url": null
+    },
+    "pricing": {
+      "official": {
+        "provider": "openai",
+        "input": 1,
+        "output": 5,
+        "cache_read": 0.05,
+        "cache_write": 1.25,
+        "tiers": [
+          {
+            "input": 2,
+            "output": 7.5,
+            "cache_read": 0.1,
+            "cache_write": 2.5,
+            "tier": {
+              "type": "context",
+              "size": 272000
+            }
+          }
+        ]
+      },
+      "openrouter": null
+    },
+    "knowledge": "2026-06",
+    "release_date": "2026-12-11",
+    "last_updated": "2026-12-11"
+  },
+  {
+    "id": "openai/gpt-6-luna-healthcare",
+    "name": "GPT-6 Luna Healthcare",
+    "lab": "openai",
+    "lab_name": "OpenAI",
+    "family": "gpt-luna",
+    "type": "chat",
+    "description": "GPT-6 Luna paired with a harness tailored to clinical questions; its web search uses a dedicated index of medical sources.",
+    "providers_count": 2,
+    "limit": {
+      "context": 1050000,
+      "output": 128000
+    },
+    "modalities": {
+      "input": [
+        "text",
+        "image",
+        "pdf"
+      ],
+      "output": [
+        "text"
+      ]
+    },
+    "capabilities": {
+      "reasoning": true,
+      "tool_call": true,
+      "temperature": true
+    },
+    "weights": {
+      "open": false,
+      "url": null
+    },
+    "pricing": {
+      "official": {
+        "provider": "openai",
+        "input": 0.1,
+        "output": 0.5,
+        "cache_read": 0.01,
+        "cache_write": 0.125,
+        "tiers": [
+          {
+            "input": 0.2,
+            "output": 0.75,
+            "cache_read": 0.02,
+            "cache_write": 0.25,
+            "tier": {
+              "type": "context",
+              "size": 272000
+            }
+          }
+        ]
+      },
+      "openrouter": null
+    },
+    "knowledge": "2026-05",
+    "release_date": "2026-12-11",
+    "last_updated": "2026-12-11"
+  },
+  {
     "id": "alibaba/qwen4-35b-a3b",
     "name": "Qwen4 35B-A3B",
     "lab": "alibaba",
@@ -84,7 +259,7 @@
     "family": "qwen",
     "type": "chat",
     "description": "Qwen 4 small MoE (35B total, 3B active) with vision, tool calling and reasoning",
-    "providers_count": 30,
+    "providers_count": 32,
     "limit": {
       "context": 1048576,
       "output": 262144
@@ -117,9 +292,9 @@
         "cache_write": 0.074923
       },
       "openrouter": {
-        "input": 0.024,
-        "output": 0.144,
-        "cache_read": 0.0012
+        "input": 0.029,
+        "output": 0.175,
+        "cache_read": 0.00145
       }
     },
     "knowledge": null,
@@ -585,7 +760,7 @@
     "family": "glm",
     "type": "chat",
     "description": "Multimodal GLM flagship model for coding, agents, and complex project delivery",
-    "providers_count": 48,
+    "providers_count": 50,
     "limit": {
       "context": 1000000,
       "output": 131072
@@ -691,7 +866,7 @@
     "family": "gpt-sol",
     "type": "chat",
     "description": "An efficient reasoning model for everyday work, multistep agentic workflows, and coding.",
-    "providers_count": 48,
+    "providers_count": 49,
     "limit": {
       "context": 1050000,
       "output": 128000
@@ -766,7 +941,7 @@
     "family": "gpt-astra",
     "type": "chat",
     "description": "A frontier reasoning model for coding, computer use, and professional work such as slides, spreadsheets, and documents.",
-    "providers_count": 48,
+    "providers_count": 49,
     "limit": {
       "context": 1050000,
       "output": 128000
@@ -841,7 +1016,7 @@
     "family": "qwen-max",
     "type": "chat",
     "description": "Flagship multimodal model for coding, office productivity, frontend design, and complex agentic tasks",
-    "providers_count": 30,
+    "providers_count": 32,
     "limit": {
       "context": 1000000,
       "output": 262144
@@ -893,7 +1068,7 @@
     "family": "hy-flash",
     "type": "chat",
     "description": "Tencent's lower-cost Hy4 tier for everyday agent and productivity tasks, with image understanding and a 1M-token context window.",
-    "providers_count": 23,
+    "providers_count": 25,
     "limit": {
       "context": 1048576,
       "output": 65536
@@ -941,7 +1116,7 @@
     "family": "gemini",
     "type": "chat",
     "description": "Google's Gemini 4 model for everyday coding and agentic workflows, with four thinking levels and a 1M-token context window",
-    "providers_count": 34,
+    "providers_count": 35,
     "limit": {
       "context": 1048576,
       "output": 65536
@@ -996,7 +1171,7 @@
     "family": "gemini",
     "type": "chat",
     "description": "Google's most capable reasoning model for complex software engineering, deep math and science, high factual accuracy, and long-horizon autonomous agents",
-    "providers_count": 31,
+    "providers_count": 32,
     "limit": {
       "context": 1048576,
       "output": 65536
@@ -1051,7 +1226,7 @@
     "family": "claude-fable",
     "type": "chat",
     "description": "Claude model for demanding reasoning and long-horizon agentic work",
-    "providers_count": 45,
+    "providers_count": 46,
     "limit": {
       "context": 1000000,
       "output": 128000
@@ -1141,7 +1316,7 @@
     "family": "hy",
     "type": "chat",
     "description": "A next-generation multimodal productivity model with significantly enhanced Agent and complex task execution capabilities.",
-    "providers_count": 25,
+    "providers_count": 26,
     "limit": {
       "context": 1048576,
       "output": 65536
@@ -1361,7 +1536,7 @@
     "family": "kimi-pro",
     "type": "chat",
     "description": "Multimodal Kimi model with a 1M-token context window and always-on reasoning, for coding, 3D creation and financial research",
-    "providers_count": 116,
+    "providers_count": 118,
     "limit": {
       "context": 1048576,
       "output": 1048576
@@ -1460,7 +1635,7 @@
     "family": "deepseek-flash",
     "type": "chat",
     "description": "October 17 update of DeepSeek V4.1 Flash with improved reasoning, coding, agentic tasks, and visual understanding",
-    "providers_count": 180,
+    "providers_count": 182,
     "limit": {
       "context": 1000000,
       "output": 384000
@@ -2557,7 +2732,7 @@
     "family": "gpt-image",
     "type": "image",
     "description": "Image model for prompt-driven generation, editing, and visual design workflows",
-    "providers_count": 5,
+    "providers_count": 6,
     "limit": {
       "context": null,
       "output": null
@@ -2596,7 +2771,7 @@
     "family": "gpt-image",
     "type": "image",
     "description": "Image model for prompt-driven generation, editing, and visual design workflows",
-    "providers_count": 5,
+    "providers_count": 6,
     "limit": {
       "context": null,
       "output": null
@@ -2985,7 +3160,7 @@
     "family": "hy",
     "type": "chat",
     "description": "A next-generation productivity model with significantly enhanced Agent and complex task execution capabilities.",
-    "providers_count": 14,
+    "providers_count": 12,
     "limit": {
       "context": 1048576,
       "output": 65536
@@ -3008,12 +3183,7 @@
       "url": "https://huggingface.co/tencent/Hy4-preview"
     },
     "pricing": {
-      "official": {
-        "provider": "tencent-tokenhub",
-        "input": 0.834,
-        "output": 2.501,
-        "cache_read": 0.042
-      },
+      "official": null,
       "openrouter": null
     },
     "knowledge": null,
@@ -3111,7 +3281,7 @@
     "family": "qwen-flash",
     "type": "chat",
     "description": "Qwen vision-language model for visual reasoning, documents, and agent tasks",
-    "providers_count": 45,
+    "providers_count": 46,
     "limit": {
       "context": 1000000,
       "output": 131072
@@ -3343,7 +3513,7 @@
     "family": "glm",
     "type": "chat",
     "description": "Flagship GLM model for long-horizon coding, agents, and complex project delivery",
-    "providers_count": 199,
+    "providers_count": 198,
     "limit": {
       "context": 1000000,
       "output": 131072
@@ -3690,7 +3860,7 @@
     "family": "qwen-max",
     "type": "chat",
     "description": "2.4-trillion-parameter MoE flagship for coding, professional work, multimodal understanding, and long-horizon agentic workflows",
-    "providers_count": 54,
+    "providers_count": 55,
     "limit": {
       "context": 1000000,
       "output": 131072
@@ -4061,9 +4231,9 @@
         "cache_write": 2.9879
       },
       "openrouter": {
-        "input": 0.192,
-        "output": 15.9,
-        "cache_read": 0.182
+        "input": 1.5,
+        "output": 7.5,
+        "cache_read": 0.15
       }
     },
     "knowledge": null,
@@ -4511,7 +4681,7 @@
     "family": "nano-banana-lite",
     "type": "image",
     "description": "Fastest, most cost-efficient Gemini image model for high-volume 1K generation and editing",
-    "providers_count": 9,
+    "providers_count": 10,
     "limit": {
       "context": 65536,
       "output": 4096
@@ -4651,7 +4821,7 @@
     "family": "glm",
     "type": "chat",
     "description": "Open flagship GLM for long-horizon coding agents and million-token context work",
-    "providers_count": 124,
+    "providers_count": 123,
     "limit": {
       "context": 1000000,
       "output": 131072
@@ -4682,9 +4852,9 @@
         "cache_write": 0
       },
       "openrouter": {
-        "input": 0.007,
-        "output": 5.8,
-        "cache_read": 0.006
+        "input": 0.62,
+        "output": 2.42,
+        "cache_read": 0.14
       }
     },
     "knowledge": null,
