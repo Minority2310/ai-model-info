@@ -66,7 +66,7 @@
     "family": "gpt-astra",
     "type": "chat",
     "description": "OpenAI's flagship reasoning model for complex coding, visual design, research and professional work, with native audio understanding.",
-    "providers_count": 24,
+    "providers_count": 26,
     "limit": {
       "context": 1050000,
       "output": 128000
@@ -760,7 +760,7 @@
     "family": "glm",
     "type": "chat",
     "description": "Multimodal GLM flagship model for coding, agents, and complex project delivery",
-    "providers_count": 50,
+    "providers_count": 51,
     "limit": {
       "context": 1000000,
       "output": 131072
@@ -1536,7 +1536,7 @@
     "family": "kimi-pro",
     "type": "chat",
     "description": "Multimodal Kimi model with a 1M-token context window and always-on reasoning, for coding, 3D creation and financial research",
-    "providers_count": 118,
+    "providers_count": 119,
     "limit": {
       "context": 1048576,
       "output": 1048576
@@ -1569,7 +1569,7 @@
         "cache_write": 1.9437
       },
       "openrouter": {
-        "input": 0.253,
+        "input": 0.23,
         "output": 8.1,
         "cache_read": 0.18
       }
@@ -3404,9 +3404,9 @@
         "cache_write": 0
       },
       "openrouter": {
-        "input": 0.08,
-        "output": 0.5,
-        "cache_read": 0.012
+        "input": 0.074,
+        "output": 0.24,
+        "cache_read": 0.02
       }
     },
     "knowledge": null,
@@ -3496,9 +3496,9 @@
     "pricing": {
       "official": null,
       "openrouter": {
-        "input": 0.06,
-        "output": 1.25,
-        "cache_read": 0.01632
+        "input": 0.45,
+        "output": 3,
+        "cache_read": 0.1
       }
     },
     "knowledge": null,
@@ -4812,53 +4812,5 @@
     "knowledge": "2026-01",
     "release_date": "2026-06-30",
     "last_updated": "2026-06-30"
-  },
-  {
-    "id": "zhipuai/glm-5.2",
-    "name": "GLM-5.2",
-    "lab": "zhipuai",
-    "lab_name": "Zhipu AI",
-    "family": "glm",
-    "type": "chat",
-    "description": "Open flagship GLM for long-horizon coding agents and million-token context work",
-    "providers_count": 123,
-    "limit": {
-      "context": 1000000,
-      "output": 131072
-    },
-    "modalities": {
-      "input": [
-        "text"
-      ],
-      "output": [
-        "text"
-      ]
-    },
-    "capabilities": {
-      "reasoning": true,
-      "tool_call": true,
-      "temperature": true
-    },
-    "weights": {
-      "open": true,
-      "url": "https://huggingface.co/zai-org/GLM-5.2"
-    },
-    "pricing": {
-      "official": {
-        "provider": "zhipuai",
-        "input": 1.19516,
-        "output": 4.18306,
-        "cache_read": 0.29879,
-        "cache_write": 0
-      },
-      "openrouter": {
-        "input": 0.62,
-        "output": 2.42,
-        "cache_read": 0.14
-      }
-    },
-    "knowledge": null,
-    "release_date": "2026-06-16",
-    "last_updated": "2026-06-16"
   }
 ]
