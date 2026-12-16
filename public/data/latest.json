@@ -7,7 +7,7 @@
     "family": "minimax-m",
     "type": "chat",
     "description": "High-speed MiniMax-M4 with the same performance and about 2-3x output speed",
-    "providers_count": 7,
+    "providers_count": 8,
     "limit": {
       "context": 1000000,
       "output": 262144
@@ -52,7 +52,7 @@
     "family": "deepseek-flash",
     "type": "chat",
     "description": "December 14 update of DeepSeek V4.1 Flash with improved long-horizon agentic tasks, computer use, and project building",
-    "providers_count": 62,
+    "providers_count": 74,
     "limit": {
       "context": 1000000,
       "output": 384000
@@ -160,7 +160,7 @@
     "family": "gpt-astra",
     "type": "chat",
     "description": "OpenAI's flagship reasoning model for complex coding, visual design, research and professional work, with native audio understanding.",
-    "providers_count": 27,
+    "providers_count": 28,
     "limit": {
       "context": 1050000,
       "output": 128000
@@ -386,9 +386,9 @@
         "cache_write": 0.074923
       },
       "openrouter": {
-        "input": 0.024,
-        "output": 0.144,
-        "cache_read": 0.0012
+        "input": 0.029,
+        "output": 0.175,
+        "cache_read": 0.00145
       }
     },
     "knowledge": null,
@@ -855,7 +855,7 @@
     "family": "glm",
     "type": "chat",
     "description": "Multimodal GLM flagship model for coding, agents, and complex project delivery",
-    "providers_count": 51,
+    "providers_count": 52,
     "limit": {
       "context": 1000000,
       "output": 131072
@@ -906,7 +906,7 @@
     "family": "gemini",
     "type": "chat",
     "description": "Google's Gemini 4 model for fast, frontier-level coding, knowledge work and science workflows, with four thinking levels and a 1M-token context window",
-    "providers_count": 35,
+    "providers_count": 36,
     "limit": {
       "context": 1048576,
       "output": 65536
@@ -961,7 +961,7 @@
     "family": "gpt-sol",
     "type": "chat",
     "description": "An efficient reasoning model for everyday work, multistep agentic workflows, and coding.",
-    "providers_count": 49,
+    "providers_count": 50,
     "limit": {
       "context": 1050000,
       "output": 128000
@@ -1211,7 +1211,7 @@
     "family": "gemini",
     "type": "chat",
     "description": "Google's Gemini 4 model for everyday coding and agentic workflows, with four thinking levels and a 1M-token context window",
-    "providers_count": 36,
+    "providers_count": 37,
     "limit": {
       "context": 1048576,
       "output": 65536
@@ -1266,7 +1266,7 @@
     "family": "gemini",
     "type": "chat",
     "description": "Google's most capable reasoning model for complex software engineering, deep math and science, high factual accuracy, and long-horizon autonomous agents",
-    "providers_count": 33,
+    "providers_count": 34,
     "limit": {
       "context": 1048576,
       "output": 65536
@@ -1631,7 +1631,7 @@
     "family": "kimi-pro",
     "type": "chat",
     "description": "Multimodal Kimi model with a 1M-token context window and always-on reasoning, for coding, 3D creation and financial research",
-    "providers_count": 120,
+    "providers_count": 122,
     "limit": {
       "context": 1048576,
       "output": 1048576
@@ -1730,7 +1730,7 @@
     "family": "deepseek-flash",
     "type": "chat",
     "description": "October 17 update of DeepSeek V4.1 Flash with improved reasoning, coding, agentic tasks, and visual understanding",
-    "providers_count": 175,
+    "providers_count": 176,
     "limit": {
       "context": 1000000,
       "output": 384000
@@ -1756,9 +1756,9 @@
     "pricing": {
       "official": null,
       "openrouter": {
-        "input": 0.036,
-        "output": 0.5,
-        "cache_read": 0.01
+        "input": 0.3,
+        "output": 1.2,
+        "cache_read": 0.006
       }
     },
     "knowledge": "2025-05",
@@ -1773,7 +1773,7 @@
     "family": "gemini",
     "type": "chat",
     "description": "Google's flagship reasoning model for complex software engineering, deep math and science, and long-horizon autonomous agents",
-    "providers_count": 41,
+    "providers_count": 40,
     "limit": {
       "context": 1048576,
       "output": 65536
@@ -2034,7 +2034,7 @@
     "family": "gpt-sol",
     "type": "chat",
     "description": "Near-Astra performance for complex coding, computer use, and professional work at a lower cost.",
-    "providers_count": 75,
+    "providers_count": 74,
     "limit": {
       "context": 1050000,
       "output": 128000
@@ -2778,7 +2778,7 @@
     "family": "deepseek-flash",
     "type": "chat",
     "description": "DeepSeek V4.1 Flash model for reasoning and agentic coding",
-    "providers_count": 133,
+    "providers_count": 132,
     "limit": {
       "context": 1000000,
       "output": 384000
@@ -2939,7 +2939,7 @@
     "family": "gpt-astra",
     "type": "chat",
     "description": "GPT-6 Astra is OpenAI's most capable model for complex reasoning, coding, computer use, research, and document creation.",
-    "providers_count": 74,
+    "providers_count": 73,
     "limit": {
       "context": 1050000,
       "output": 128000
@@ -3060,7 +3060,7 @@
     "family": "gemini-flash",
     "type": "chat",
     "description": "Google's most intelligent Flash model, engineered for long-horizon software engineering, autonomous agents, and complex enterprise workflows",
-    "providers_count": 54,
+    "providers_count": 53,
     "limit": {
       "context": 1048576,
       "output": 65536
@@ -3287,7 +3287,7 @@
     "family": "qwen-flash",
     "type": "chat",
     "description": "Open-weight experimental preview of the Qwen4 architecture: hybrid-attention MoE (125B total, 6B active) with vision encoder for coding, agent tasks, and image and video understanding",
-    "providers_count": 8,
+    "providers_count": 10,
     "limit": {
       "context": 262144,
       "output": 131072
@@ -3313,7 +3313,11 @@
     },
     "pricing": {
       "official": null,
-      "openrouter": null
+      "openrouter": {
+        "input": 0.15,
+        "output": 0.5,
+        "cache_read": 0.03
+      }
     },
     "knowledge": null,
     "release_date": "2026-08-27",
@@ -3493,9 +3497,9 @@
         "cache_write": 0
       },
       "openrouter": {
-        "input": 0.042,
-        "output": 0.184,
-        "cache_read": 0.041
+        "input": 0.08,
+        "output": 0.5,
+        "cache_read": 0.012
       }
     },
     "knowledge": null,
@@ -3541,9 +3545,9 @@
         "cache_read": 0.022
       },
       "openrouter": {
-        "input": 0.55,
-        "output": 2,
-        "cache_read": 0.3
+        "input": 0.66,
+        "output": 1.98,
+        "cache_read": 0.022
       }
     },
     "knowledge": null,
@@ -3585,9 +3589,9 @@
     "pricing": {
       "official": null,
       "openrouter": {
-        "input": 0.06,
-        "output": 1.25,
-        "cache_read": 0.01632
+        "input": 0.035,
+        "output": 1.5,
+        "cache_read": 0.0175
       }
     },
     "knowledge": null,
@@ -3602,7 +3606,7 @@
     "family": "glm",
     "type": "chat",
     "description": "Flagship GLM model for long-horizon coding, agents, and complex project delivery",
-    "providers_count": 200,
+    "providers_count": 199,
     "limit": {
       "context": 1000000,
       "output": 131072
@@ -3795,7 +3799,7 @@
     "family": "grok",
     "type": "chat",
     "description": "xAI's frontier model for long-running agents, coding, knowledge work, and visual projects",
-    "providers_count": 42,
+    "providers_count": 41,
     "limit": {
       "context": 500000,
       "output": 500000
