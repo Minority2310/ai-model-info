@@ -1,5 +1,103 @@
 [
   {
+    "id": "stepfun/stepaudio-3-chat",
+    "name": "StepAudio 3 Chat",
+    "lab": "stepfun",
+    "lab_name": "StepFun",
+    "family": "step-audio",
+    "type": "chat",
+    "description": "Speech-understanding chat model that takes spoken or written turns, reads tone and context, calls tools and replies in text",
+    "providers_count": 3,
+    "limit": {
+      "context": null,
+      "output": null
+    },
+    "modalities": {
+      "input": [
+        "text",
+        "audio"
+      ],
+      "output": [
+        "text"
+      ]
+    },
+    "capabilities": {
+      "reasoning": false,
+      "tool_call": true,
+      "temperature": true
+    },
+    "weights": {
+      "open": false,
+      "url": null
+    },
+    "pricing": {
+      "official": {
+        "provider": "stepfun",
+        "input": 0.4022,
+        "output": 3.2772,
+        "cache_read": 0.10427
+      },
+      "openrouter": null
+    },
+    "knowledge": null,
+    "release_date": "2026-12-18",
+    "last_updated": "2026-12-18"
+  },
+  {
+    "id": "google/gemini-helium",
+    "name": "Gemini Helium",
+    "lab": "google",
+    "lab_name": "Google",
+    "family": "gemini",
+    "type": "chat",
+    "description": "Google's fast, efficient Gemini model for high-volume workloads, parallel subagents and everyday coding, with five thinking levels and a 1M-token context window",
+    "providers_count": 10,
+    "limit": {
+      "context": 1048576,
+      "output": 65536
+    },
+    "modalities": {
+      "input": [
+        "text",
+        "image",
+        "audio",
+        "video",
+        "pdf"
+      ],
+      "output": [
+        "text"
+      ]
+    },
+    "capabilities": {
+      "reasoning": true,
+      "tool_call": true,
+      "temperature": false
+    },
+    "weights": {
+      "open": false,
+      "url": null
+    },
+    "pricing": {
+      "official": {
+        "provider": "google",
+        "input": 1.5,
+        "output": 7.5,
+        "cache_read": 0.075,
+        "input_audio": 1.5
+      },
+      "openrouter": {
+        "input": 1.5,
+        "output": 7.5,
+        "reasoning": 7.5,
+        "cache_read": 0.075,
+        "input_audio": 1.5
+      }
+    },
+    "knowledge": null,
+    "release_date": "2026-12-18",
+    "last_updated": "2026-12-18"
+  },
+  {
     "id": "minimax/MiniMax-M4-Highspeed",
     "name": "MiniMax-M4-Highspeed",
     "lab": "minimax",
@@ -52,7 +150,7 @@
     "family": "deepseek-flash",
     "type": "chat",
     "description": "December 14 update of DeepSeek V4.1 Flash with improved long-horizon agentic tasks, computer use, and project building",
-    "providers_count": 97,
+    "providers_count": 118,
     "limit": {
       "context": 1000000,
       "output": 384000
@@ -85,8 +183,8 @@
       },
       "openrouter": {
         "input": 0.034,
-        "output": 0.46,
-        "cache_read": 0.009
+        "output": 0.6,
+        "cache_read": 0.0165
       }
     },
     "knowledge": "2025-05",
@@ -944,7 +1042,6 @@
         "output": 15,
         "reasoning": 15,
         "cache_read": 0.15,
-        "cache_write": 0.083333,
         "input_audio": 3
       }
     },
@@ -960,7 +1057,7 @@
     "family": "gpt-sol",
     "type": "chat",
     "description": "An efficient reasoning model for everyday work, multistep agentic workflows, and coding.",
-    "providers_count": 51,
+    "providers_count": 52,
     "limit": {
       "context": 1050000,
       "output": 128000
@@ -1035,7 +1132,7 @@
     "family": "gpt-astra",
     "type": "chat",
     "description": "A frontier reasoning model for coding, computer use, and professional work such as slides, spreadsheets, and documents.",
-    "providers_count": 50,
+    "providers_count": 51,
     "limit": {
       "context": 1050000,
       "output": 128000
@@ -1110,7 +1207,7 @@
     "family": "qwen-max",
     "type": "chat",
     "description": "Flagship multimodal model for coding, office productivity, frontend design, and complex agentic tasks",
-    "providers_count": 33,
+    "providers_count": 34,
     "limit": {
       "context": 1000000,
       "output": 262144
@@ -1210,7 +1307,7 @@
     "family": "gemini",
     "type": "chat",
     "description": "Google's Gemini 4 model for everyday coding and agentic workflows, with four thinking levels and a 1M-token context window",
-    "providers_count": 40,
+    "providers_count": 41,
     "limit": {
       "context": 1048576,
       "output": 65536
@@ -1249,7 +1346,6 @@
         "output": 7.5,
         "reasoning": 7.5,
         "cache_read": 0.075,
-        "cache_write": 0.083333,
         "input_audio": 1.5
       }
     },
@@ -1265,7 +1361,7 @@
     "family": "gemini",
     "type": "chat",
     "description": "Google's most capable reasoning model for complex software engineering, deep math and science, high factual accuracy, and long-horizon autonomous agents",
-    "providers_count": 37,
+    "providers_count": 38,
     "limit": {
       "context": 1048576,
       "output": 65536
@@ -1304,13 +1400,52 @@
         "output": 20,
         "reasoning": 20,
         "cache_read": 0.2,
-        "cache_write": 0.375,
         "input_audio": 4
       }
     },
     "knowledge": "2026-03",
     "release_date": "2026-11-10",
     "last_updated": "2026-11-10"
+  },
+  {
+    "id": "anthropic/claude-mythos-5-2",
+    "name": "Claude Mythos 5.2",
+    "lab": "anthropic",
+    "lab_name": "Anthropic",
+    "family": "claude-mythos",
+    "type": "chat",
+    "description": "Restricted Claude model for advanced cybersecurity and biology research workflows",
+    "providers_count": 1,
+    "limit": {
+      "context": 1000000,
+      "output": 128000
+    },
+    "modalities": {
+      "input": [
+        "text",
+        "image",
+        "pdf"
+      ],
+      "output": [
+        "text"
+      ]
+    },
+    "capabilities": {
+      "reasoning": true,
+      "tool_call": true,
+      "temperature": false
+    },
+    "weights": {
+      "open": false,
+      "url": null
+    },
+    "pricing": {
+      "official": null,
+      "openrouter": null
+    },
+    "knowledge": "2026-06",
+    "release_date": "2026-11-09",
+    "last_updated": "2026-11-09"
   },
   {
     "id": "anthropic/claude-fable-5-2",
@@ -1320,7 +1455,7 @@
     "family": "claude-fable",
     "type": "chat",
     "description": "Claude model for demanding reasoning and long-horizon agentic work",
-    "providers_count": 46,
+    "providers_count": 47,
     "limit": {
       "context": 1000000,
       "output": 128000
@@ -1509,7 +1644,7 @@
     "family": "gpt-terra",
     "type": "chat",
     "description": "Fast, efficient model for visual reasoning, precise computer use, and clear, natural writing.",
-    "providers_count": 55,
+    "providers_count": 56,
     "limit": {
       "context": 1050000,
       "output": 128000
@@ -1630,7 +1765,7 @@
     "family": "kimi-pro",
     "type": "chat",
     "description": "Multimodal Kimi model with a 1M-token context window and always-on reasoning, for coding, 3D creation and financial research",
-    "providers_count": 124,
+    "providers_count": 125,
     "limit": {
       "context": 1048576,
       "output": 1048576
@@ -1663,9 +1798,9 @@
         "cache_write": 1.9437
       },
       "openrouter": {
-        "input": 0.207,
-        "output": 8.1,
-        "cache_read": 0.155
+        "input": 1.35,
+        "output": 6.75,
+        "cache_read": 0.135
       }
     },
     "knowledge": null,
@@ -1729,7 +1864,7 @@
     "family": "deepseek-flash",
     "type": "chat",
     "description": "October 17 update of DeepSeek V4.1 Flash with improved reasoning, coding, agentic tasks, and visual understanding",
-    "providers_count": 177,
+    "providers_count": 175,
     "limit": {
       "context": 1000000,
       "output": 384000
@@ -1772,7 +1907,7 @@
     "family": "gemini",
     "type": "chat",
     "description": "Google's flagship reasoning model for complex software engineering, deep math and science, and long-horizon autonomous agents",
-    "providers_count": 40,
+    "providers_count": 41,
     "limit": {
       "context": 1048576,
       "output": 65536
@@ -1811,7 +1946,6 @@
         "output": 20,
         "reasoning": 20,
         "cache_read": 0.2,
-        "cache_write": 0.375,
         "input_audio": 4
       }
     },
@@ -2553,7 +2687,7 @@
     "family": "step",
     "type": "chat",
     "description": "StepFun's next-generation flagship base model for coding and professional knowledge work, with native text, image, and video input and a 1M-token context window",
-    "providers_count": 20,
+    "providers_count": 18,
     "limit": {
       "context": 1000000,
       "output": 65536
@@ -2777,7 +2911,7 @@
     "family": "deepseek-flash",
     "type": "chat",
     "description": "DeepSeek V4.1 Flash model for reasoning and agentic coding",
-    "providers_count": 132,
+    "providers_count": 131,
     "limit": {
       "context": 1000000,
       "output": 384000
@@ -3286,7 +3420,7 @@
     "family": "qwen-flash",
     "type": "chat",
     "description": "Open-weight experimental preview of the Qwen4 architecture: hybrid-attention MoE (125B total, 6B active) with vision encoder for coding, agent tasks, and image and video understanding",
-    "providers_count": 10,
+    "providers_count": 9,
     "limit": {
       "context": 262144,
       "output": 131072
@@ -3509,7 +3643,7 @@
     "family": "deepseek-pro",
     "type": "chat",
     "description": "DeepSeek V4 Pro snapshot with million-token context and support for thinking and non-thinking modes",
-    "providers_count": 71,
+    "providers_count": 70,
     "limit": {
       "context": 1000000,
       "output": 384000
@@ -3584,9 +3718,9 @@
     "pricing": {
       "official": null,
       "openrouter": {
-        "input": 0.45,
-        "output": 3,
-        "cache_read": 0.1
+        "input": 0.06,
+        "output": 1.96,
+        "cache_read": 0.059
       }
     },
     "knowledge": null,
@@ -3601,7 +3735,7 @@
     "family": "glm",
     "type": "chat",
     "description": "Flagship GLM model for long-horizon coding, agents, and complex project delivery",
-    "providers_count": 200,
+    "providers_count": 199,
     "limit": {
       "context": 1000000,
       "output": 131072
@@ -3751,7 +3885,7 @@
     "family": "qwen",
     "type": "chat",
     "description": "Open-weight sparse MoE (2.4T total, 95B active), the open-weight twin of Qwen3.8 Max for coding, research, complex reasoning, and agentic workflows",
-    "providers_count": 27,
+    "providers_count": 26,
     "limit": {
       "context": 262144,
       "output": 131072
@@ -3994,7 +4128,7 @@
     "family": "deepseek-flash",
     "type": "chat",
     "description": "Official DeepSeek V4 Flash release with enhanced agentic capabilities and integrated DSpark speculative decoding",
-    "providers_count": 88,
+    "providers_count": 89,
     "limit": {
       "context": 1000000,
       "output": 384000
