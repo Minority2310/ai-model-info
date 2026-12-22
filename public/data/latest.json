@@ -1,5 +1,147 @@
 [
   {
+    "id": "moonshotai/kimi-k3.2-flash",
+    "name": "Kimi K3.2 Flash",
+    "lab": "moonshotai",
+    "lab_name": "Moonshot AI",
+    "family": "kimi-flash",
+    "type": "chat",
+    "description": "Smaller, faster multimodal Kimi model with a 1M-token context window and always-on reasoning for everyday coding, research, and agentic tasks",
+    "providers_count": 2,
+    "limit": {
+      "context": 1048576,
+      "output": 1048576
+    },
+    "modalities": {
+      "input": [
+        "text",
+        "image",
+        "video"
+      ],
+      "output": [
+        "text"
+      ]
+    },
+    "capabilities": {
+      "reasoning": true,
+      "tool_call": true,
+      "temperature": false
+    },
+    "weights": {
+      "open": false,
+      "url": null
+    },
+    "pricing": {
+      "official": null,
+      "openrouter": null
+    },
+    "knowledge": null,
+    "release_date": "2026-12-22",
+    "last_updated": "2026-12-22"
+  },
+  {
+    "id": "anthropic/claude-sonnet-5-6",
+    "name": "Claude Sonnet 5.6",
+    "lab": "anthropic",
+    "lab_name": "Anthropic",
+    "family": "claude-sonnet",
+    "type": "chat",
+    "description": "Fast Claude model for well-scoped coding, agent, and enterprise workloads",
+    "providers_count": 26,
+    "limit": {
+      "context": 1000000,
+      "output": 128000
+    },
+    "modalities": {
+      "input": [
+        "text",
+        "image",
+        "pdf"
+      ],
+      "output": [
+        "text"
+      ]
+    },
+    "capabilities": {
+      "reasoning": true,
+      "tool_call": true,
+      "temperature": false
+    },
+    "weights": {
+      "open": false,
+      "url": null
+    },
+    "pricing": {
+      "official": {
+        "provider": "anthropic",
+        "input": 2,
+        "output": 10,
+        "cache_read": 0.1,
+        "cache_write": 2.5
+      },
+      "openrouter": {
+        "input": 2,
+        "output": 10,
+        "cache_read": 0.1,
+        "cache_write": 2.5
+      }
+    },
+    "knowledge": "2026-10",
+    "release_date": "2026-12-21",
+    "last_updated": "2026-12-21"
+  },
+  {
+    "id": "anthropic/claude-opus-5-6",
+    "name": "Claude Opus 5.6",
+    "lab": "anthropic",
+    "lab_name": "Anthropic",
+    "family": "claude-opus",
+    "type": "chat",
+    "description": "Claude model for long-running agentic coding and knowledge work",
+    "providers_count": 26,
+    "limit": {
+      "context": 1000000,
+      "output": 128000
+    },
+    "modalities": {
+      "input": [
+        "text",
+        "image",
+        "pdf"
+      ],
+      "output": [
+        "text"
+      ]
+    },
+    "capabilities": {
+      "reasoning": true,
+      "tool_call": true,
+      "temperature": false
+    },
+    "weights": {
+      "open": false,
+      "url": null
+    },
+    "pricing": {
+      "official": {
+        "provider": "anthropic",
+        "input": 4,
+        "output": 20,
+        "cache_read": 0.2,
+        "cache_write": 5
+      },
+      "openrouter": {
+        "input": 4,
+        "output": 20,
+        "cache_read": 0.2,
+        "cache_write": 5
+      }
+    },
+    "knowledge": "2026-10",
+    "release_date": "2026-12-21",
+    "last_updated": "2026-12-21"
+  },
+  {
     "id": "stepfun/stepaudio-3-chat",
     "name": "StepAudio 3 Chat",
     "lab": "stepfun",
@@ -150,7 +292,7 @@
     "family": "deepseek-flash",
     "type": "chat",
     "description": "December 14 update of DeepSeek V4.1 Flash with improved long-horizon agentic tasks, computer use, and project building",
-    "providers_count": 138,
+    "providers_count": 142,
     "limit": {
       "context": 1000000,
       "output": 384000
@@ -258,7 +400,7 @@
     "family": "gpt-astra",
     "type": "chat",
     "description": "OpenAI's flagship reasoning model for complex coding, visual design, research and professional work, with native audio understanding.",
-    "providers_count": 37,
+    "providers_count": 39,
     "limit": {
       "context": 1050000,
       "output": 128000
@@ -444,6 +586,45 @@
     "last_updated": "2026-12-11"
   },
   {
+    "id": "alibaba/qwen-audio-3.1-understanding",
+    "name": "Qwen Audio 3.1 Understanding",
+    "lab": "alibaba",
+    "lab_name": "Alibaba",
+    "family": "qwen-audio",
+    "type": "chat",
+    "description": "Qwen Audio 3.1 Understanding transcribes speech by speaker and answers questions about speech, music and other sounds.",
+    "providers_count": 2,
+    "limit": {
+      "context": 65536,
+      "output": 65536
+    },
+    "modalities": {
+      "input": [
+        "text",
+        "audio"
+      ],
+      "output": [
+        "text"
+      ]
+    },
+    "capabilities": {
+      "reasoning": false,
+      "tool_call": false,
+      "temperature": false
+    },
+    "weights": {
+      "open": false,
+      "url": null
+    },
+    "pricing": {
+      "official": null,
+      "openrouter": null
+    },
+    "knowledge": null,
+    "release_date": "2026-12-08",
+    "last_updated": "2026-12-08"
+  },
+  {
     "id": "alibaba/qwen4-35b-a3b",
     "name": "Qwen4 35B-A3B",
     "lab": "alibaba",
@@ -451,7 +632,7 @@
     "family": "qwen",
     "type": "chat",
     "description": "Qwen 4 small MoE (35B total, 3B active) with vision, tool calling and reasoning",
-    "providers_count": 50,
+    "providers_count": 53,
     "limit": {
       "context": 1048576,
       "output": 262144
@@ -952,7 +1133,7 @@
     "family": "glm",
     "type": "chat",
     "description": "Multimodal GLM flagship model for coding, agents, and complex project delivery",
-    "providers_count": 55,
+    "providers_count": 56,
     "limit": {
       "context": 1000000,
       "output": 131072
@@ -1003,7 +1184,7 @@
     "family": "gemini",
     "type": "chat",
     "description": "Google's Gemini 4 model for fast, frontier-level coding, knowledge work and science workflows, with four thinking levels and a 1M-token context window",
-    "providers_count": 40,
+    "providers_count": 41,
     "limit": {
       "context": 1048576,
       "output": 65536
@@ -1057,7 +1238,7 @@
     "family": "gpt-sol",
     "type": "chat",
     "description": "An efficient reasoning model for everyday work, multistep agentic workflows, and coding.",
-    "providers_count": 54,
+    "providers_count": 55,
     "limit": {
       "context": 1050000,
       "output": 128000
@@ -1132,7 +1313,7 @@
     "family": "gpt-astra",
     "type": "chat",
     "description": "A frontier reasoning model for coding, computer use, and professional work such as slides, spreadsheets, and documents.",
-    "providers_count": 53,
+    "providers_count": 54,
     "limit": {
       "context": 1050000,
       "output": 128000
@@ -1307,7 +1488,7 @@
     "family": "gemini",
     "type": "chat",
     "description": "Google's Gemini 4 model for everyday coding and agentic workflows, with four thinking levels and a 1M-token context window",
-    "providers_count": 43,
+    "providers_count": 44,
     "limit": {
       "context": 1048576,
       "output": 65536
@@ -1361,7 +1542,7 @@
     "family": "gemini",
     "type": "chat",
     "description": "Google's most capable reasoning model for complex software engineering, deep math and science, high factual accuracy, and long-horizon autonomous agents",
-    "providers_count": 40,
+    "providers_count": 41,
     "limit": {
       "context": 1048576,
       "output": 65536
@@ -1415,7 +1596,7 @@
     "family": "claude-mythos",
     "type": "chat",
     "description": "Restricted Claude model for advanced cybersecurity and biology research workflows",
-    "providers_count": 1,
+    "providers_count": 0,
     "limit": {
       "context": 1000000,
       "output": 128000
@@ -1719,7 +1900,7 @@
     "family": "kimi-pro",
     "type": "chat",
     "description": "Faster-serving Kimi K3.1 Pro with a 1M-token context window and always-on reasoning",
-    "providers_count": 21,
+    "providers_count": 22,
     "limit": {
       "context": 1048576,
       "output": 1048576
@@ -1765,7 +1946,7 @@
     "family": "kimi-pro",
     "type": "chat",
     "description": "Multimodal Kimi model with a 1M-token context window and always-on reasoning, for coding, 3D creation and financial research",
-    "providers_count": 133,
+    "providers_count": 135,
     "limit": {
       "context": 1048576,
       "output": 1048576
@@ -1798,9 +1979,9 @@
         "cache_write": 1.9437
       },
       "openrouter": {
-        "input": 0.207,
-        "output": 8.1,
-        "cache_read": 0.155
+        "input": 4,
+        "output": 20,
+        "cache_read": 0.4
       }
     },
     "knowledge": null,
@@ -1815,7 +1996,7 @@
     "family": "minimax-m-flash",
     "type": "chat",
     "description": "Frontier multimodal coding model with 1M context window and tunable thinking depth",
-    "providers_count": 60,
+    "providers_count": 61,
     "limit": {
       "context": 1000000,
       "output": 524288
@@ -1864,7 +2045,7 @@
     "family": "deepseek-flash",
     "type": "chat",
     "description": "October 17 update of DeepSeek V4.1 Flash with improved reasoning, coding, agentic tasks, and visual understanding",
-    "providers_count": 175,
+    "providers_count": 178,
     "limit": {
       "context": 1000000,
       "output": 384000
@@ -2242,7 +2423,7 @@
     "family": "claude-sonnet",
     "type": "chat",
     "description": "Fast Claude model for everyday coding, agents, and knowledge work",
-    "providers_count": 82,
+    "providers_count": 81,
     "limit": {
       "context": 1000000,
       "output": 128000
@@ -2527,7 +2708,7 @@
     "family": "claude-opus",
     "type": "chat",
     "description": "Claude model for long-running agentic coding and knowledge work",
-    "providers_count": 87,
+    "providers_count": 86,
     "limit": {
       "context": 1000000,
       "output": 128000
@@ -2687,7 +2868,7 @@
     "family": "step",
     "type": "chat",
     "description": "StepFun's next-generation flagship base model for coding and professional knowledge work, with native text, image, and video input and a 1M-token context window",
-    "providers_count": 18,
+    "providers_count": 19,
     "limit": {
       "context": 1000000,
       "output": 65536
@@ -2871,7 +3052,7 @@
     "family": "kimi",
     "type": "chat",
     "description": "Kimi coding model with more efficient thinking and up to 1M context, available through Kimi Code",
-    "providers_count": 8,
+    "providers_count": 9,
     "limit": {
       "context": 1048576,
       "output": null
@@ -2911,7 +3092,7 @@
     "family": "deepseek-flash",
     "type": "chat",
     "description": "DeepSeek V4.1 Flash model for reasoning and agentic coding",
-    "providers_count": 132,
+    "providers_count": 133,
     "limit": {
       "context": 1000000,
       "output": 384000
@@ -2937,9 +3118,9 @@
     "pricing": {
       "official": null,
       "openrouter": {
-        "input": 0.05,
-        "output": 0.48,
-        "cache_read": 0.018
+        "input": 0.13,
+        "output": 0.59,
+        "cache_read": 0.002
       }
     },
     "knowledge": "2025-05",
@@ -3296,7 +3477,7 @@
     "family": "claude-mythos",
     "type": "chat",
     "description": "Restricted Claude model for advanced cybersecurity and biology research workflows",
-    "providers_count": 1,
+    "providers_count": 0,
     "limit": {
       "context": 1000000,
       "output": 128000
@@ -3468,7 +3649,7 @@
     "family": "qwen-flash",
     "type": "chat",
     "description": "Open-weight experimental preview of the Qwen4 architecture: hybrid-attention MoE (125B total, 6B active) with vision encoder for coding, agent tasks, and image and video understanding",
-    "providers_count": 9,
+    "providers_count": 11,
     "limit": {
       "context": 262144,
       "output": 131072
@@ -3640,7 +3821,7 @@
     "family": "glm-flash",
     "type": "chat",
     "description": "Native multimodal GLM model for efficient coding and long-horizon agent tasks",
-    "providers_count": 191,
+    "providers_count": 192,
     "limit": {
       "context": 1000000,
       "output": 131072
@@ -3674,9 +3855,9 @@
         "cache_write": 0
       },
       "openrouter": {
-        "input": 0.08,
-        "output": 0.5,
-        "cache_read": 0.012
+        "input": 0.11,
+        "output": 0.6,
+        "cache_read": 0.02
       }
     },
     "knowledge": null,
@@ -3739,7 +3920,7 @@
     "family": "qwen",
     "type": "chat",
     "description": "Dense 27B vision-language model for coding, agent tasks, and image and video understanding",
-    "providers_count": 93,
+    "providers_count": 95,
     "limit": {
       "context": 262144,
       "output": 131072
@@ -3766,9 +3947,9 @@
     "pricing": {
       "official": null,
       "openrouter": {
-        "input": 0.075,
-        "output": 1.56,
-        "cache_read": 0.0204
+        "input": 0.04,
+        "output": 1.25,
+        "cache_read": 0.01632
       }
     },
     "knowledge": null,
@@ -3783,7 +3964,7 @@
     "family": "glm",
     "type": "chat",
     "description": "Flagship GLM model for long-horizon coding, agents, and complex project delivery",
-    "providers_count": 205,
+    "providers_count": 207,
     "limit": {
       "context": 1000000,
       "output": 131072
@@ -3814,8 +3995,9 @@
         "cache_write": 0
       },
       "openrouter": {
-        "input": 0,
-        "output": 0
+        "input": 0.0774,
+        "output": 1.554,
+        "cache_read": 0.0765
       }
     },
     "knowledge": null,
@@ -4081,7 +4263,7 @@
     "family": "qwen-max",
     "type": "chat",
     "description": "2.4-trillion-parameter MoE flagship for coding, professional work, multimodal understanding, and long-horizon agentic workflows",
-    "providers_count": 55,
+    "providers_count": 56,
     "limit": {
       "context": 1000000,
       "output": 131072
@@ -4419,7 +4601,7 @@
     "family": "kimi",
     "type": "chat",
     "description": "Multimodal Kimi model with 1M context and always-on thinking for long-horizon agent work",
-    "providers_count": 145,
+    "providers_count": 146,
     "limit": {
       "context": 1048576,
       "output": 1048576
@@ -4452,9 +4634,9 @@
         "cache_write": 2.9879
       },
       "openrouter": {
-        "input": 0.192,
-        "output": 15.9,
-        "cache_read": 0.182
+        "input": 1.85,
+        "output": 9.5,
+        "cache_read": 0.140045
       }
     },
     "knowledge": null,
@@ -4789,7 +4971,7 @@
     "family": "grok",
     "type": "chat",
     "description": "xAI's Grok model for chat, coding, agentic tools, and lower hallucination risk",
-    "providers_count": 32,
+    "providers_count": 33,
     "limit": {
       "context": 500000,
       "output": 500000
@@ -4847,7 +5029,7 @@
         ]
       }
     },
-    "knowledge": null,
+    "knowledge": "2026-01",
     "release_date": "2026-07-08",
     "last_updated": "2026-07-08"
   },
@@ -4859,7 +5041,7 @@
     "family": "hy",
     "type": "chat",
     "description": "Tencent Hy reasoning model for coding, instruction following, and agent tasks",
-    "providers_count": 20,
+    "providers_count": 21,
     "limit": {
       "context": 256000,
       "output": 128000
