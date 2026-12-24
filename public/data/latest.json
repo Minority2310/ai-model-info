@@ -7,7 +7,7 @@
     "family": "kimi-flash",
     "type": "chat",
     "description": "Smaller, faster multimodal Kimi model with a 1M-token context window and always-on reasoning for everyday coding, research, and agentic tasks",
-    "providers_count": 3,
+    "providers_count": 4,
     "limit": {
       "context": 1048576,
       "output": 1048576
@@ -47,7 +47,7 @@
     "family": "claude-sonnet",
     "type": "chat",
     "description": "Fast Claude model for well-scoped coding, agent, and enterprise workloads",
-    "providers_count": 35,
+    "providers_count": 38,
     "limit": {
       "context": 1000000,
       "output": 128000
@@ -98,7 +98,7 @@
     "family": "claude-opus",
     "type": "chat",
     "description": "Claude model for long-running agentic coding and knowledge work",
-    "providers_count": 34,
+    "providers_count": 37,
     "limit": {
       "context": 1000000,
       "output": 128000
@@ -193,7 +193,7 @@
     "family": "gemini",
     "type": "chat",
     "description": "Google's fast, efficient Gemini model for high-volume workloads, parallel subagents and everyday coding, with five thinking levels and a 1M-token context window",
-    "providers_count": 18,
+    "providers_count": 20,
     "limit": {
       "context": 1048576,
       "output": 65536
@@ -235,7 +235,7 @@
         "input_audio": 1.5
       }
     },
-    "knowledge": null,
+    "knowledge": "2026-03",
     "release_date": "2026-12-18",
     "last_updated": "2026-12-18"
   },
@@ -292,7 +292,7 @@
     "family": "deepseek-flash",
     "type": "chat",
     "description": "December 14 update of DeepSeek V4.1 Flash with improved long-horizon agentic tasks, computer use, and project building",
-    "providers_count": 148,
+    "providers_count": 152,
     "limit": {
       "context": 1000000,
       "output": 384000
@@ -324,9 +324,9 @@
         "cache_read": 0.003
       },
       "openrouter": {
-        "input": 0.55,
-        "output": 1.4,
-        "cache_read": 0.077
+        "input": 0.012,
+        "output": 0.12,
+        "cache_read": 0.01
       }
     },
     "knowledge": "2025-05",
@@ -400,7 +400,7 @@
     "family": "gpt-astra",
     "type": "chat",
     "description": "OpenAI's flagship reasoning model for complex coding, visual design, research and professional work, with native audio understanding.",
-    "providers_count": 41,
+    "providers_count": 42,
     "limit": {
       "context": 1050000,
       "output": 128000
@@ -665,9 +665,8 @@
         "cache_write": 0.074923
       },
       "openrouter": {
-        "input": 0.029,
-        "output": 0.175,
-        "cache_read": 0.00145
+        "input": 0.02,
+        "output": 0.15
       }
     },
     "knowledge": null,
@@ -1134,7 +1133,7 @@
     "family": "glm",
     "type": "chat",
     "description": "Multimodal GLM flagship model for coding, agents, and complex project delivery",
-    "providers_count": 57,
+    "providers_count": 58,
     "limit": {
       "context": 1000000,
       "output": 131072
@@ -1156,8 +1155,8 @@
       "temperature": true
     },
     "weights": {
-      "open": false,
-      "url": null
+      "open": true,
+      "url": "https://huggingface.co/zai-org/GLM-5.4"
     },
     "pricing": {
       "official": {
@@ -1637,7 +1636,7 @@
     "family": "claude-fable",
     "type": "chat",
     "description": "Claude model for demanding reasoning and long-horizon agentic work",
-    "providers_count": 51,
+    "providers_count": 52,
     "limit": {
       "context": 1000000,
       "output": 128000
@@ -1947,7 +1946,7 @@
     "family": "kimi-pro",
     "type": "chat",
     "description": "Multimodal Kimi model with a 1M-token context window and always-on reasoning, for coding, 3D creation and financial research",
-    "providers_count": 136,
+    "providers_count": 135,
     "limit": {
       "context": 1048576,
       "output": 1048576
@@ -1980,9 +1979,9 @@
         "cache_write": 1.9437
       },
       "openrouter": {
-        "input": 0.2298,
-        "output": 8.991,
-        "cache_read": 0.17205
+        "input": 4,
+        "output": 20,
+        "cache_read": 0.4
       }
     },
     "knowledge": null,
@@ -2072,9 +2071,9 @@
     "pricing": {
       "official": null,
       "openrouter": {
-        "input": 0.3,
-        "output": 1.2,
-        "cache_read": 0.006
+        "input": 0.098,
+        "output": 0.294,
+        "cache_read": 0.0029
       }
     },
     "knowledge": "2025-05",
@@ -2256,7 +2255,7 @@
         "output": 7.5
       }
     },
-    "knowledge": null,
+    "knowledge": "2026-03",
     "release_date": "2026-10-06",
     "last_updated": "2026-10-06"
   },
@@ -3093,7 +3092,7 @@
     "family": "deepseek-flash",
     "type": "chat",
     "description": "DeepSeek V4.1 Flash model for reasoning and agentic coding",
-    "providers_count": 132,
+    "providers_count": 134,
     "limit": {
       "context": 1000000,
       "output": 384000
@@ -3411,7 +3410,7 @@
       },
       "openrouter": null
     },
-    "knowledge": null,
+    "knowledge": "2026-03",
     "release_date": "2026-09-02",
     "last_updated": "2026-09-02"
   },
@@ -3466,7 +3465,7 @@
         "input_audio": 0.75
       }
     },
-    "knowledge": null,
+    "knowledge": "2026-03",
     "release_date": "2026-09-02",
     "last_updated": "2026-09-02"
   },
@@ -3597,7 +3596,7 @@
       "openrouter": {
         "input": 0.2156,
         "output": 0.6468,
-        "cache_read": 0.00686
+        "cache_read": 0.0069
       }
     },
     "knowledge": null,
@@ -3810,7 +3809,7 @@
       "official": null,
       "openrouter": null
     },
-    "knowledge": null,
+    "knowledge": "2025-01",
     "release_date": "2026-08-26",
     "last_updated": "2026-08-26"
   },
@@ -3856,9 +3855,9 @@
         "cache_write": 0
       },
       "openrouter": {
-        "input": 0.11,
-        "output": 0.6,
-        "cache_read": 0.02
+        "input": 0.075,
+        "output": 0.25,
+        "cache_read": 0.015
       }
     },
     "knowledge": null,
@@ -3965,7 +3964,7 @@
     "family": "glm",
     "type": "chat",
     "description": "Flagship GLM model for long-horizon coding, agents, and complex project delivery",
-    "providers_count": 208,
+    "providers_count": 207,
     "limit": {
       "context": 1000000,
       "output": 131072
@@ -4602,7 +4601,7 @@
     "family": "kimi",
     "type": "chat",
     "description": "Multimodal Kimi model with 1M context and always-on thinking for long-horizon agent work",
-    "providers_count": 146,
+    "providers_count": 145,
     "limit": {
       "context": 1048576,
       "output": 1048576
