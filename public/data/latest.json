@@ -7,7 +7,7 @@
     "family": "hy-flash",
     "type": "chat",
     "description": "Tencent's updated 220B-parameter (12B active) multimodal MoE model in the Hy flash line, with scaled-up post-training for knowledge work, frontend development, and computer use, image understanding, and a 1M-token context window.",
-    "providers_count": 10,
+    "providers_count": 16,
     "limit": {
       "context": 1048576,
       "output": 65536
@@ -55,7 +55,7 @@
     "family": "kimi-flash",
     "type": "chat",
     "description": "Smaller, faster multimodal Kimi model with a 1M-token context window and always-on reasoning for everyday coding, research, and agentic tasks",
-    "providers_count": 4,
+    "providers_count": 9,
     "limit": {
       "context": 1048576,
       "output": 1048576
@@ -81,7 +81,11 @@
     },
     "pricing": {
       "official": null,
-      "openrouter": null
+      "openrouter": {
+        "input": 0.3,
+        "output": 1.2,
+        "cache_read": 0.006
+      }
     },
     "knowledge": null,
     "release_date": "2026-12-22",
@@ -340,7 +344,7 @@
     "family": "deepseek-flash",
     "type": "chat",
     "description": "December 14 update of DeepSeek V4.1 Flash with improved long-horizon agentic tasks, computer use, and project building",
-    "providers_count": 156,
+    "providers_count": 165,
     "limit": {
       "context": 1000000,
       "output": 384000
@@ -372,9 +376,9 @@
         "cache_read": 0.003
       },
       "openrouter": {
-        "input": 0.01,
-        "output": 0.12,
-        "cache_read": 0.09
+        "input": 0.21,
+        "output": 1.1,
+        "cache_read": 0.0021
       }
     },
     "knowledge": "2025-05",
@@ -680,7 +684,7 @@
     "family": "qwen",
     "type": "chat",
     "description": "Qwen 4 small MoE (35B total, 3B active) with vision, tool calling and reasoning",
-    "providers_count": 55,
+    "providers_count": 58,
     "limit": {
       "context": 1048576,
       "output": 262144
@@ -1182,7 +1186,7 @@
     "family": "glm",
     "type": "chat",
     "description": "Multimodal GLM flagship model for coding, agents, and complex project delivery",
-    "providers_count": 66,
+    "providers_count": 72,
     "limit": {
       "context": 1000000,
       "output": 131072
@@ -1489,7 +1493,7 @@
     "family": "hy-flash",
     "type": "chat",
     "description": "Tencent's lower-cost Hy4 tier for everyday agent and productivity tasks, with image understanding and a 1M-token context window.",
-    "providers_count": 25,
+    "providers_count": 23,
     "limit": {
       "context": 1048576,
       "output": 65536
@@ -2089,7 +2093,7 @@
     "family": "deepseek-flash",
     "type": "chat",
     "description": "October 17 update of DeepSeek V4.1 Flash with improved reasoning, coding, agentic tasks, and visual understanding",
-    "providers_count": 175,
+    "providers_count": 176,
     "limit": {
       "context": 1000000,
       "output": 384000
@@ -2115,9 +2119,9 @@
     "pricing": {
       "official": null,
       "openrouter": {
-        "input": 0.21,
-        "output": 1.1,
-        "cache_read": 0.0021
+        "input": 0.04,
+        "output": 0.3,
+        "cache_read": 0.0111
       }
     },
     "knowledge": "2025-05",
@@ -3136,7 +3140,7 @@
     "family": "deepseek-flash",
     "type": "chat",
     "description": "DeepSeek V4.1 Flash model for reasoning and agentic coding",
-    "providers_count": 132,
+    "providers_count": 133,
     "limit": {
       "context": 1000000,
       "output": 384000
@@ -3162,9 +3166,9 @@
     "pricing": {
       "official": null,
       "openrouter": {
-        "input": 0.13,
-        "output": 0.59,
-        "cache_read": 0.002
+        "input": 0.05,
+        "output": 0.24,
+        "cache_read": 0.018
       }
     },
     "knowledge": "2025-05",
@@ -3466,7 +3470,7 @@
     "family": "gemini-flash",
     "type": "chat",
     "description": "Google's most intelligent Flash model, engineered for long-horizon software engineering, autonomous agents, and complex enterprise workflows",
-    "providers_count": 54,
+    "providers_count": 55,
     "limit": {
       "context": 1048576,
       "output": 65536
@@ -3776,7 +3780,7 @@
     "family": "qwen-flash",
     "type": "chat",
     "description": "Qwen vision-language model for visual reasoning, documents, and agent tasks",
-    "providers_count": 47,
+    "providers_count": 49,
     "limit": {
       "context": 1000000,
       "output": 131072
@@ -3947,9 +3951,9 @@
         "cache_read": 0.022
       },
       "openrouter": {
-        "input": 0.66,
-        "output": 1.98,
-        "cache_read": 0.022
+        "input": 1.32,
+        "output": 3.96,
+        "cache_read": 0.044
       }
     },
     "knowledge": null,
@@ -3964,7 +3968,7 @@
     "family": "qwen",
     "type": "chat",
     "description": "Dense 27B vision-language model for coding, agent tasks, and image and video understanding",
-    "providers_count": 96,
+    "providers_count": 95,
     "limit": {
       "context": 262144,
       "output": 131072
@@ -3991,9 +3995,9 @@
     "pricing": {
       "official": null,
       "openrouter": {
-        "input": 0.04,
-        "output": 1.25,
-        "cache_read": 0.01632
+        "input": 0.06,
+        "output": 1.96,
+        "cache_read": 0.059
       }
     },
     "knowledge": null,
@@ -4008,7 +4012,7 @@
     "family": "glm",
     "type": "chat",
     "description": "Flagship GLM model for long-horizon coding, agents, and complex project delivery",
-    "providers_count": 207,
+    "providers_count": 208,
     "limit": {
       "context": 1000000,
       "output": 131072
@@ -4039,8 +4043,9 @@
         "cache_write": 0
       },
       "openrouter": {
-        "input": 0,
-        "output": 0
+        "input": 1.8,
+        "output": 5.75,
+        "cache_read": 0.45
       }
     },
     "knowledge": null,
@@ -4353,7 +4358,7 @@
     "family": "deepseek-flash",
     "type": "chat",
     "description": "Official DeepSeek V4 Flash release with enhanced agentic capabilities and integrated DSpark speculative decoding",
-    "providers_count": 91,
+    "providers_count": 92,
     "limit": {
       "context": 1000000,
       "output": 384000
@@ -4677,9 +4682,9 @@
         "cache_write": 2.9879
       },
       "openrouter": {
-        "input": 2.3,
-        "output": 12,
-        "cache_read": 0.17411
+        "input": 0.192,
+        "output": 15.9,
+        "cache_read": 0.182
       }
     },
     "knowledge": null,
@@ -4939,7 +4944,7 @@
     "family": "gpt-luna",
     "type": "chat",
     "description": "Cost-efficient GPT-5.6 model for fast, high-volume workloads",
-    "providers_count": 80,
+    "providers_count": 81,
     "limit": {
       "context": 1050000,
       "output": 128000
@@ -5084,7 +5089,7 @@
     "family": "hy",
     "type": "chat",
     "description": "Tencent Hy reasoning model for coding, instruction following, and agent tasks",
-    "providers_count": 21,
+    "providers_count": 20,
     "limit": {
       "context": 256000,
       "output": 128000
