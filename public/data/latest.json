@@ -7,7 +7,7 @@
     "family": "hy-flash",
     "type": "chat",
     "description": "Tencent's updated 220B-parameter (12B active) multimodal MoE model in the Hy flash line, with scaled-up post-training for knowledge work, frontend development, and computer use, image understanding, and a 1M-token context window.",
-    "providers_count": 16,
+    "providers_count": 20,
     "limit": {
       "context": 1048576,
       "output": 65536
@@ -38,9 +38,9 @@
         "cache_read": 0.003
       },
       "openrouter": {
-        "input": 0.035,
-        "output": 0.1405,
-        "cache_read": 0.0015
+        "input": 0.15,
+        "output": 0.6,
+        "cache_read": 0.015
       }
     },
     "knowledge": null,
@@ -344,7 +344,7 @@
     "family": "deepseek-flash",
     "type": "chat",
     "description": "December 14 update of DeepSeek V4.1 Flash with improved long-horizon agentic tasks, computer use, and project building",
-    "providers_count": 165,
+    "providers_count": 173,
     "limit": {
       "context": 1000000,
       "output": 384000
@@ -376,9 +376,9 @@
         "cache_read": 0.003
       },
       "openrouter": {
-        "input": 0.21,
-        "output": 1.1,
-        "cache_read": 0.0021
+        "input": 0.02,
+        "output": 0.1,
+        "cache_read": 0.018
       }
     },
     "knowledge": "2025-05",
@@ -1186,7 +1186,7 @@
     "family": "glm",
     "type": "chat",
     "description": "Multimodal GLM flagship model for coding, agents, and complex project delivery",
-    "providers_count": 72,
+    "providers_count": 75,
     "limit": {
       "context": 1000000,
       "output": 131072
@@ -1994,7 +1994,7 @@
     "family": "kimi-pro",
     "type": "chat",
     "description": "Multimodal Kimi model with a 1M-token context window and always-on reasoning, for coding, 3D creation and financial research",
-    "providers_count": 136,
+    "providers_count": 137,
     "limit": {
       "context": 1048576,
       "output": 1048576
@@ -2093,7 +2093,7 @@
     "family": "deepseek-flash",
     "type": "chat",
     "description": "October 17 update of DeepSeek V4.1 Flash with improved reasoning, coding, agentic tasks, and visual understanding",
-    "providers_count": 176,
+    "providers_count": 168,
     "limit": {
       "context": 1000000,
       "output": 384000
@@ -2119,9 +2119,9 @@
     "pricing": {
       "official": null,
       "openrouter": {
-        "input": 0.04,
-        "output": 0.3,
-        "cache_read": 0.0111
+        "input": 0.3,
+        "output": 1.2,
+        "cache_read": 0.006
       }
     },
     "knowledge": "2025-05",
@@ -3903,9 +3903,9 @@
         "cache_write": 0
       },
       "openrouter": {
-        "input": 0.075,
-        "output": 0.25,
-        "cache_read": 0.015
+        "input": 0.08,
+        "output": 0.5,
+        "cache_read": 0.012
       }
     },
     "knowledge": null,
@@ -3920,7 +3920,7 @@
     "family": "deepseek-pro",
     "type": "chat",
     "description": "DeepSeek V4 Pro snapshot with million-token context and support for thinking and non-thinking modes",
-    "providers_count": 69,
+    "providers_count": 68,
     "limit": {
       "context": 1000000,
       "output": 384000
@@ -3995,9 +3995,9 @@
     "pricing": {
       "official": null,
       "openrouter": {
-        "input": 0.06,
-        "output": 1.96,
-        "cache_read": 0.059
+        "input": 0.04,
+        "output": 1.25,
+        "cache_read": 0.01632
       }
     },
     "knowledge": null,
@@ -4043,9 +4043,8 @@
         "cache_write": 0
       },
       "openrouter": {
-        "input": 1.8,
-        "output": 5.75,
-        "cache_read": 0.45
+        "input": 0,
+        "output": 0
       }
     },
     "knowledge": null,
@@ -4649,7 +4648,7 @@
     "family": "kimi",
     "type": "chat",
     "description": "Multimodal Kimi model with 1M context and always-on thinking for long-horizon agent work",
-    "providers_count": 145,
+    "providers_count": 143,
     "limit": {
       "context": 1048576,
       "output": 1048576
