@@ -7,7 +7,7 @@
     "family": "hy-flash",
     "type": "chat",
     "description": "Tencent's updated 220B-parameter (12B active) multimodal MoE model in the Hy flash line, with scaled-up post-training for knowledge work, frontend development, and computer use, image understanding, and a 1M-token context window.",
-    "providers_count": 20,
+    "providers_count": 21,
     "limit": {
       "context": 1048576,
       "output": 65536
@@ -38,9 +38,9 @@
         "cache_read": 0.003
       },
       "openrouter": {
-        "input": 0.035,
-        "output": 0.1405,
-        "cache_read": 0.0015
+        "input": 0.6,
+        "output": 2.4,
+        "cache_read": 0.06
       }
     },
     "knowledge": null,
@@ -55,7 +55,7 @@
     "family": "kimi-flash",
     "type": "chat",
     "description": "Smaller, faster multimodal Kimi model with a 1M-token context window and always-on reasoning for everyday coding, research, and agentic tasks",
-    "providers_count": 10,
+    "providers_count": 16,
     "limit": {
       "context": 1048576,
       "output": 1048576
@@ -80,7 +80,13 @@
       "url": null
     },
     "pricing": {
-      "official": null,
+      "official": {
+        "provider": "moonshotai-cn",
+        "input": 0.2991,
+        "output": 1.1966,
+        "cache_read": 0.006,
+        "cache_write": 0.2991
+      },
       "openrouter": {
         "input": 0.3,
         "output": 1.2,
@@ -201,7 +207,7 @@
     "family": "step-audio",
     "type": "chat",
     "description": "Speech-understanding chat model that takes spoken or written turns, reads tone and context, calls tools and replies in text",
-    "providers_count": 3,
+    "providers_count": 5,
     "limit": {
       "context": null,
       "output": null
@@ -245,7 +251,7 @@
     "family": "gemini",
     "type": "chat",
     "description": "Google's fast, efficient Gemini model for high-volume workloads, parallel subagents and everyday coding, with five thinking levels and a 1M-token context window",
-    "providers_count": 22,
+    "providers_count": 23,
     "limit": {
       "context": 1048576,
       "output": 65536
@@ -344,7 +350,7 @@
     "family": "deepseek-flash",
     "type": "chat",
     "description": "December 14 update of DeepSeek V4.1 Flash with improved long-horizon agentic tasks, computer use, and project building",
-    "providers_count": 173,
+    "providers_count": 179,
     "limit": {
       "context": 1000000,
       "output": 384000
@@ -376,9 +382,9 @@
         "cache_read": 0.003
       },
       "openrouter": {
-        "input": 0.02,
-        "output": 0.1,
-        "cache_read": 0.018
+        "input": 0.21,
+        "output": 1.1,
+        "cache_read": 0.0021
       }
     },
     "knowledge": "2025-05",
@@ -684,7 +690,7 @@
     "family": "qwen",
     "type": "chat",
     "description": "Qwen 4 small MoE (35B total, 3B active) with vision, tool calling and reasoning",
-    "providers_count": 58,
+    "providers_count": 60,
     "limit": {
       "context": 1048576,
       "output": 262144
@@ -717,8 +723,9 @@
         "cache_write": 0.074923
       },
       "openrouter": {
-        "input": 0.02,
-        "output": 0.15
+        "input": 0.029,
+        "output": 0.175,
+        "cache_read": 0.00145
       }
     },
     "knowledge": null,
@@ -782,7 +789,7 @@
     "family": "step",
     "type": "chat",
     "description": "StepFun's flagship model for agentic work, coding and professional tasks, with native text, image and video input and a 1M-token context window",
-    "providers_count": 20,
+    "providers_count": 21,
     "limit": {
       "context": 1000000,
       "output": 65536
@@ -1185,7 +1192,7 @@
     "family": "glm",
     "type": "chat",
     "description": "Multimodal GLM flagship model for coding, agents, and complex project delivery",
-    "providers_count": 76,
+    "providers_count": 79,
     "limit": {
       "context": 1000000,
       "output": 131072
@@ -1236,7 +1243,7 @@
     "family": "gemini",
     "type": "chat",
     "description": "Google's Gemini 4 model for fast, frontier-level coding, knowledge work and science workflows, with four thinking levels and a 1M-token context window",
-    "providers_count": 42,
+    "providers_count": 43,
     "limit": {
       "context": 1048576,
       "output": 65536
@@ -1589,7 +1596,7 @@
     "family": "gemini",
     "type": "chat",
     "description": "Google's most capable reasoning model for complex software engineering, deep math and science, high factual accuracy, and long-horizon autonomous agents",
-    "providers_count": 41,
+    "providers_count": 42,
     "limit": {
       "context": 1048576,
       "output": 65536
@@ -2092,7 +2099,7 @@
     "family": "deepseek-flash",
     "type": "chat",
     "description": "October 17 update of DeepSeek V4.1 Flash with improved reasoning, coding, agentic tasks, and visual understanding",
-    "providers_count": 166,
+    "providers_count": 165,
     "limit": {
       "context": 1000000,
       "output": 384000
@@ -2118,9 +2125,9 @@
     "pricing": {
       "official": null,
       "openrouter": {
-        "input": 0.098,
-        "output": 0.294,
-        "cache_read": 0.0029
+        "input": 0.3,
+        "output": 1.2,
+        "cache_read": 0.006
       }
     },
     "knowledge": "2025-05",
@@ -3902,9 +3909,9 @@
         "cache_write": 0
       },
       "openrouter": {
-        "input": 0.075,
-        "output": 0.25,
-        "cache_read": 0.015
+        "input": 0.08,
+        "output": 0.5,
+        "cache_read": 0.012
       }
     },
     "knowledge": null,
@@ -3994,9 +4001,9 @@
     "pricing": {
       "official": null,
       "openrouter": {
-        "input": 0.06,
-        "output": 1.96,
-        "cache_read": 0.059
+        "input": 0.04,
+        "output": 1.25,
+        "cache_read": 0.01632
       }
     },
     "knowledge": null,
