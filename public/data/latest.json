@@ -7,7 +7,7 @@
     "family": "hy-flash",
     "type": "chat",
     "description": "Tencent's updated 220B-parameter (12B active) multimodal MoE model in the Hy flash line, with scaled-up post-training for knowledge work, frontend development, and computer use, image understanding, and a 1M-token context window.",
-    "providers_count": 21,
+    "providers_count": 22,
     "limit": {
       "context": 1048576,
       "output": 65536
@@ -38,9 +38,9 @@
         "cache_read": 0.003
       },
       "openrouter": {
-        "input": 0.6,
-        "output": 2.4,
-        "cache_read": 0.06
+        "input": 0.035,
+        "output": 0.1405,
+        "cache_read": 0.0015
       }
     },
     "knowledge": null,
@@ -55,7 +55,7 @@
     "family": "kimi-flash",
     "type": "chat",
     "description": "Smaller, faster multimodal Kimi model with a 1M-token context window and always-on reasoning for everyday coding, research, and agentic tasks",
-    "providers_count": 16,
+    "providers_count": 21,
     "limit": {
       "context": 1048576,
       "output": 1048576
@@ -105,7 +105,7 @@
     "family": "claude-sonnet",
     "type": "chat",
     "description": "Fast Claude model for well-scoped coding, agent, and enterprise workloads",
-    "providers_count": 40,
+    "providers_count": 42,
     "limit": {
       "context": 1000000,
       "output": 128000
@@ -156,7 +156,7 @@
     "family": "claude-opus",
     "type": "chat",
     "description": "Claude model for long-running agentic coding and knowledge work",
-    "providers_count": 39,
+    "providers_count": 41,
     "limit": {
       "context": 1000000,
       "output": 128000
@@ -251,7 +251,7 @@
     "family": "gemini",
     "type": "chat",
     "description": "Google's fast, efficient Gemini model for high-volume workloads, parallel subagents and everyday coding, with five thinking levels and a 1M-token context window",
-    "providers_count": 23,
+    "providers_count": 24,
     "limit": {
       "context": 1048576,
       "output": 65536
@@ -350,7 +350,7 @@
     "family": "deepseek-flash",
     "type": "chat",
     "description": "December 14 update of DeepSeek V4.1 Flash with improved long-horizon agentic tasks, computer use, and project building",
-    "providers_count": 179,
+    "providers_count": 180,
     "limit": {
       "context": 1000000,
       "output": 384000
@@ -690,7 +690,7 @@
     "family": "qwen",
     "type": "chat",
     "description": "Qwen 4 small MoE (35B total, 3B active) with vision, tool calling and reasoning",
-    "providers_count": 60,
+    "providers_count": 62,
     "limit": {
       "context": 1048576,
       "output": 262144
@@ -723,9 +723,9 @@
         "cache_write": 0.074923
       },
       "openrouter": {
-        "input": 0.029,
-        "output": 0.175,
-        "cache_read": 0.00145
+        "input": 0.06,
+        "output": 0.36,
+        "cache_read": 0.003
       }
     },
     "knowledge": null,
@@ -740,7 +740,7 @@
     "family": "minimax-m",
     "type": "chat",
     "description": "MiniMax flagship natively multimodal model for long-horizon coding and agentic tasks",
-    "providers_count": 30,
+    "providers_count": 32,
     "limit": {
       "context": 1000000,
       "output": 262144
@@ -1192,7 +1192,7 @@
     "family": "glm",
     "type": "chat",
     "description": "Multimodal GLM flagship model for coding, agents, and complex project delivery",
-    "providers_count": 79,
+    "providers_count": 81,
     "limit": {
       "context": 1000000,
       "output": 131072
@@ -1447,7 +1447,7 @@
     "family": "qwen-max",
     "type": "chat",
     "description": "Flagship multimodal model for coding, office productivity, frontend design, and complex agentic tasks",
-    "providers_count": 36,
+    "providers_count": 37,
     "limit": {
       "context": 1000000,
       "output": 262144
@@ -1525,9 +1525,9 @@
     "pricing": {
       "official": null,
       "openrouter": {
-        "input": 0.035,
-        "output": 0.1405,
-        "cache_read": 0.0015
+        "input": 0.05,
+        "output": 0.2,
+        "cache_read": 0.003
       }
     },
     "knowledge": null,
@@ -1596,7 +1596,7 @@
     "family": "gemini",
     "type": "chat",
     "description": "Google's most capable reasoning model for complex software engineering, deep math and science, high factual accuracy, and long-horizon autonomous agents",
-    "providers_count": 42,
+    "providers_count": 43,
     "limit": {
       "context": 1048576,
       "output": 65536
@@ -2033,9 +2033,9 @@
         "cache_write": 1.9437
       },
       "openrouter": {
-        "input": 2.7,
-        "output": 13.5,
-        "cache_read": 0.27
+        "input": 0.3,
+        "output": 8,
+        "cache_read": 0.15
       }
     },
     "knowledge": null,
@@ -2099,7 +2099,7 @@
     "family": "deepseek-flash",
     "type": "chat",
     "description": "October 17 update of DeepSeek V4.1 Flash with improved reasoning, coding, agentic tasks, and visual understanding",
-    "providers_count": 165,
+    "providers_count": 164,
     "limit": {
       "context": 1000000,
       "output": 384000
@@ -2125,9 +2125,9 @@
     "pricing": {
       "official": null,
       "openrouter": {
-        "input": 0.3,
-        "output": 1.2,
-        "cache_read": 0.006
+        "input": 0.04,
+        "output": 0.3,
+        "cache_read": 0.0111
       }
     },
     "knowledge": "2025-05",
@@ -3146,7 +3146,7 @@
     "family": "deepseek-flash",
     "type": "chat",
     "description": "DeepSeek V4.1 Flash model for reasoning and agentic coding",
-    "providers_count": 133,
+    "providers_count": 134,
     "limit": {
       "context": 1000000,
       "output": 384000
@@ -3875,7 +3875,7 @@
     "family": "glm-flash",
     "type": "chat",
     "description": "Native multimodal GLM model for efficient coding and long-horizon agent tasks",
-    "providers_count": 195,
+    "providers_count": 193,
     "limit": {
       "context": 1000000,
       "output": 131072
@@ -4001,9 +4001,9 @@
     "pricing": {
       "official": null,
       "openrouter": {
-        "input": 0.04,
-        "output": 1.25,
-        "cache_read": 0.01632
+        "input": 0.06,
+        "output": 1.96,
+        "cache_read": 0.059
       }
     },
     "knowledge": null,
@@ -4049,9 +4049,9 @@
         "cache_write": 0
       },
       "openrouter": {
-        "input": 0.45,
-        "output": 2,
-        "cache_read": 0
+        "input": 1.8,
+        "output": 5.75,
+        "cache_read": 0.45
       }
     },
     "knowledge": null,
@@ -4364,7 +4364,7 @@
     "family": "deepseek-flash",
     "type": "chat",
     "description": "Official DeepSeek V4 Flash release with enhanced agentic capabilities and integrated DSpark speculative decoding",
-    "providers_count": 92,
+    "providers_count": 90,
     "limit": {
       "context": 1000000,
       "output": 384000
@@ -4505,7 +4505,7 @@
     "family": "gemini-flash",
     "type": "chat",
     "description": "Fast Gemini model balancing multimodal reasoning, tool use, and cost",
-    "providers_count": 34,
+    "providers_count": 35,
     "limit": {
       "context": 1048576,
       "output": 65536
@@ -4655,7 +4655,7 @@
     "family": "kimi",
     "type": "chat",
     "description": "Multimodal Kimi model with 1M context and always-on thinking for long-horizon agent work",
-    "providers_count": 143,
+    "providers_count": 142,
     "limit": {
       "context": 1048576,
       "output": 1048576
@@ -5025,7 +5025,7 @@
     "family": "grok",
     "type": "chat",
     "description": "xAI's Grok model for chat, coding, agentic tools, and lower hallucination risk",
-    "providers_count": 33,
+    "providers_count": 32,
     "limit": {
       "context": 500000,
       "output": 500000
@@ -5095,7 +5095,7 @@
     "family": "hy",
     "type": "chat",
     "description": "Tencent Hy reasoning model for coding, instruction following, and agent tasks",
-    "providers_count": 20,
+    "providers_count": 19,
     "limit": {
       "context": 256000,
       "output": 128000
