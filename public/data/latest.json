@@ -55,7 +55,7 @@
     "family": "kimi-flash",
     "type": "chat",
     "description": "Smaller, faster multimodal Kimi model with a 1M-token context window and always-on reasoning for everyday coding, research, and agentic tasks",
-    "providers_count": 21,
+    "providers_count": 25,
     "limit": {
       "context": 1048576,
       "output": 1048576
@@ -382,9 +382,9 @@
         "cache_read": 0.003
       },
       "openrouter": {
-        "input": 0.21,
-        "output": 1.1,
-        "cache_read": 0.0021
+        "input": 0.15,
+        "output": 0.6,
+        "cache_read": 0.003
       }
     },
     "knowledge": "2025-05",
@@ -690,7 +690,7 @@
     "family": "qwen",
     "type": "chat",
     "description": "Qwen 4 small MoE (35B total, 3B active) with vision, tool calling and reasoning",
-    "providers_count": 62,
+    "providers_count": 70,
     "limit": {
       "context": 1048576,
       "output": 262144
@@ -1192,7 +1192,7 @@
     "family": "glm",
     "type": "chat",
     "description": "Multimodal GLM flagship model for coding, agents, and complex project delivery",
-    "providers_count": 81,
+    "providers_count": 83,
     "limit": {
       "context": 1000000,
       "output": 131072
@@ -2033,9 +2033,9 @@
         "cache_write": 1.9437
       },
       "openrouter": {
-        "input": 0.3,
-        "output": 8,
-        "cache_read": 0.15
+        "input": 2.7,
+        "output": 13.5,
+        "cache_read": 0.27
       }
     },
     "knowledge": null,
@@ -3146,7 +3146,7 @@
     "family": "deepseek-flash",
     "type": "chat",
     "description": "DeepSeek V4.1 Flash model for reasoning and agentic coding",
-    "providers_count": 134,
+    "providers_count": 133,
     "limit": {
       "context": 1000000,
       "output": 384000
@@ -3174,7 +3174,7 @@
       "openrouter": {
         "input": 0.05,
         "output": 0.24,
-        "cache_read": 0.018
+        "cache_read": 0.024
       }
     },
     "knowledge": "2025-05",
@@ -3665,7 +3665,7 @@
     "family": "hy",
     "type": "chat",
     "description": "A next-generation productivity model with significantly enhanced Agent and complex task execution capabilities.",
-    "providers_count": 12,
+    "providers_count": 11,
     "limit": {
       "context": 1048576,
       "output": 65536
@@ -3926,7 +3926,7 @@
     "family": "deepseek-pro",
     "type": "chat",
     "description": "DeepSeek V4 Pro snapshot with million-token context and support for thinking and non-thinking modes",
-    "providers_count": 68,
+    "providers_count": 69,
     "limit": {
       "context": 1000000,
       "output": 384000
@@ -3974,7 +3974,7 @@
     "family": "qwen",
     "type": "chat",
     "description": "Dense 27B vision-language model for coding, agent tasks, and image and video understanding",
-    "providers_count": 95,
+    "providers_count": 93,
     "limit": {
       "context": 262144,
       "output": 131072
@@ -4049,9 +4049,8 @@
         "cache_write": 0
       },
       "openrouter": {
-        "input": 1.8,
-        "output": 5.75,
-        "cache_read": 0.45
+        "input": 0,
+        "output": 0
       }
     },
     "knowledge": null,
@@ -4505,7 +4504,7 @@
     "family": "gemini-flash",
     "type": "chat",
     "description": "Fast Gemini model balancing multimodal reasoning, tool use, and cost",
-    "providers_count": 35,
+    "providers_count": 34,
     "limit": {
       "context": 1048576,
       "output": 65536
@@ -5095,7 +5094,7 @@
     "family": "hy",
     "type": "chat",
     "description": "Tencent Hy reasoning model for coding, instruction following, and agent tasks",
-    "providers_count": 19,
+    "providers_count": 18,
     "limit": {
       "context": 256000,
       "output": 128000
